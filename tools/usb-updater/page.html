@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'">
+<title>Обновление HAL 9000 · SAO Eye A3</title>
+<style>
+  :root { color-scheme: dark; font: 16px/1.5 system-ui, sans-serif; background: #101113; color: #efeeed; }
+  body { min-height: 100vh; display: grid; align-items: center; margin: 0; }
+  main { width: min(460px, calc(100vw - 56px)); margin: 32px auto; }
+  h1 { font-size: clamp(24px, 6vw, 36px); letter-spacing: -.035em; line-height: 1.15; margin: 0 0 20px; }
+  p { color: #bfbfc2; margin: 0 0 20px; }
+  button { border: 0; border-radius: 6px; background: #bf3833; color: white; font: 600 16px/1.35 system-ui, sans-serif; padding: 12px 19px; cursor: pointer; }
+  button:disabled { opacity: .6; cursor: default; }
+  button:focus-visible { outline: 2px solid white; outline-offset: 4px; }
+  progress { display: block; width: 100%; margin-top: 24px; height: 6px; accent-color: #e4645d; }
+  #status { color: #efeeed; font-size: 15px; margin: 12px 0 0; min-height: 3em; }
+</style>
+</head>
+<body>
+<main>
+<h1>Обновление HAL 9000</h1>
+<p>SAO Eye A3 с RP2040‑Zero. Подключи плату по USB с питанием от бейджа и закрой Thonny, если он открыт.</p>
+<button id="flash" type="button">Выбрать Zero и обновить</button>
+<progress aria-label="Ход обновления" value="0" max="100"></progress>
+<p id="status" role="status">Готово к подключению.</p>
+</main>
+<script type="application/json" id="package">__PAYLOAD__</script>
+<script>
+__CODE__
+</script>
+</body>
+</html>

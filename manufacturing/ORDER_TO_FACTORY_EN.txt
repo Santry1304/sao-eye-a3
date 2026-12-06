@@ -1,0 +1,10 @@
+Please manufacture 5 bare PCBs from SAO_EYE_A3_Gerber.zip.
+Board: 40.00 x 38.00 mm measured on the Edge.Cuts centerline, 2 layers, FR4,
+1.6 mm thickness, 1 oz copper on both layers, lead-free HASL, green solder mask,
+white silkscreen on both sides. No assembly, stencil, panelization or V-cut.
+Separate plated and non-plated Excellon files are included:
+54 plated holes (14 x 0.30 mm, 26 x 1.00 mm, 14 x 1.10 mm),
+4 non-plated mounting holes of 2.20 mm. Do not plate the mounting holes.
+Preserve the silkscreen text on its specified side. Please place any factory
+order mark clear of connectors, mounting holes and the two custom inscriptions.
+This is a prototype order. No controlled impedance or filled vias are required.

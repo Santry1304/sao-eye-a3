@@ -1,0 +1,75 @@
+{
+  "carrier_mm": [
+    40.0,
+    38.0,
+    1.6
+  ],
+  "carrier_holes": [
+    [
+      2.5,
+      2.5
+    ],
+    [
+      37.5,
+      2.5
+    ],
+    [
+      2.5,
+      35.5
+    ],
+    [
+      37.5,
+      35.5
+    ]
+  ],
+  "carrier_hole_mm": 2.2,
+  "printed_screw_hole_mm": 2.4,
+  "rail_mm": 4.5,
+  "lcd_origin": [
+    5.0,
+    4.5
+  ],
+  "lcd_mm": [
+    30.0,
+    24.04
+  ],
+  "lcd_holes": [
+    [
+      2.6,
+      2.67
+    ],
+    [
+      27.4,
+      2.67
+    ],
+    [
+      2.6,
+      21.47
+    ],
+    [
+      27.4,
+      21.47
+    ]
+  ],
+  "lcd_hole_mm": 2.0,
+  "lcd_thickness_assumed": 1.6,
+  "lcd_underside_parts_max": 3.0,
+  "lcd_front_keepout_y": [
+    4.8,
+    19.3
+  ],
+  "locating_pin_mm": 1.6,
+  "pin_height_mm": 1.65,
+  "lcd_free_gap_mm": 0.25,
+  "spacer_mm": 6.0,
+  "tray_mm": 2.5,
+  "cap_mm": 2.0,
+  "support_radius_mm": 1.9,
+  "cap_corner_radius_mm": 1.65,
+  "carrier_front_parts_max": 2.0,
+  "carrier_rear_fastener_radius_max": 2.0,
+  "carrier_screw_length_mm": 18,
+  "nut_height_assumed": 1.6,
+  "source": "QDtech MSP0961 size drawing: PCB30x24.04, hole pitch24.8x18.8, lower inset2.57. Upper inset=24.04-18.8-2.57=2.67; X centered. Physical sample and printed fit must be measured.",
+  "physical_fit_tested": false
+}

@@ -1,0 +1,84 @@
+{
+  "status": "PASS",
+  "nominal_only": true,
+  "sample_measurement_required": true,
+  "physical_fit_tested": false,
+  "lcd_origin_mm": [
+    5.0,
+    4.5
+  ],
+  "lcd_hole_centers_mm": [
+    [
+      7.6,
+      7.17
+    ],
+    [
+      32.4,
+      7.17
+    ],
+    [
+      7.6,
+      25.97
+    ],
+    [
+      32.4,
+      25.97
+    ]
+  ],
+  "button_centers_mm": [
+    [
+      10.25,
+      33.75
+    ],
+    [
+      29.75,
+      33.75
+    ]
+  ],
+  "glass_keepout_clear": true,
+  "button_finger_radius_mm": 4.5,
+  "button_obstruction_negative_control_rejected": true,
+  "LCD_solder_joint_keepout_radius_mm": 1.15,
+  "LCD_solder_joints_clear": true,
+  "lcd_underside_z_mm": 8.5,
+  "retainer_bottom_z_mm": 10.35,
+  "front_top_z_mm": 12.35,
+  "vertical_clearance_under_assumed_LCD_parts_mm": 3.5,
+  "screw_protrusion_above_nut_mm": 2.450000000000001,
+  "assumed_LCD_thickness_mm": 1.6,
+  "assumed_LCD_underside_component_max_mm": 3.0,
+  "mesh": {
+    "tray": {
+      "watertight": true,
+      "volume_mm3": 1400.11441920849,
+      "bounds_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          40.0,
+          38.0,
+          4.34999942779541
+        ]
+      ]
+    },
+    "retainer": {
+      "watertight": true,
+      "volume_mm3": 1026.8639906765893,
+      "bounds_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          40.0,
+          38.0,
+          2.0
+        ]
+      ]
+    }
+  }
+}

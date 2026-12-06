@@ -1,0 +1,5046 @@
+{
+  "source_commit": "078798f",
+  "method": "Original A3 renderer with desktop framebuf model; no physical display comparison",
+  "cases": [
+    {
+      "kind": 0,
+      "style": 0,
+      "mood": 0,
+      "pose": [
+        0,
+        0,
+        0,
+        11
+      ],
+      "sha256": "473b3091da10b58b560e909e56059566ad89278734ceae90354e422ebe94df91"
+    },
+    {
+      "kind": 0,
+      "style": 0,
+      "mood": 0,
+      "pose": [
+        -25,
+        -5,
+        0,
+        8
+      ],
+      "sha256": "3ac4616d1bfd506fac80a3e5ac020358461e6f8d623106a1d56b55906754a8d6"
+    },
+    {
+      "kind": 0,
+      "style": 0,
+      "mood": 0,
+      "pose": [
+        25,
+        5,
+        0,
+        14
+      ],
+      "sha256": "0ffa5348eb346ef805841cebef82b3a628ebade159aa12784d39e880f010798c"
+    },
+    {
+      "kind": 0,
+      "style": 0,
+      "mood": 0,
+      "pose": [
+        12,
+        -3,
+        0.25,
+        12
+      ],
+      "sha256": "10f875ed22b53f1f2fc7cea34af0ba391f24cc2bcb74cae260bac83547da21cd"
+    },
+    {
+      "kind": 0,
+      "style": 0,
+      "mood": 0,
+      "pose": [
+        -9,
+        4,
+        0.5,
+        10
+      ],
+      "sha256": "41aeb5e000c4adb3870998197b1f82da76c45c56a206bed159784c466b3f947b"
+    },
+    {
+      "kind": 0,
+      "style": 0,
+      "mood": 0,
+      "pose": [
+        0,
+        0,
+        0.875,
+        9
+      ],
+      "sha256": "dd42d0afc1102edbbdde713967ea3ae0ca1c877cf33e9b67f55642fe6ff9b4f9"
+    },
+    {
+      "kind": 0,
+      "style": 0,
+      "mood": 0,
+      "pose": [
+        5,
+        -1,
+        1,
+        13
+      ],
+      "sha256": "c65206769723a13afe80c0d925531639ceef9c2eb97eee3b1b542739ec40597f"
+    },
+    {
+      "kind": 0,
+      "style": 0,
+      "mood": 1,
+      "pose": [
+        0,
+        0,
+        0,
+        11
+      ],
+      "sha256": "726075eae8c80650141631ea4ac6927b402032cd99e2cc2b0eaab04aa6d229a6"
+    },
+    {
+      "kind": 0,
+      "style": 0,
+      "mood": 1,
+      "pose": [
+        -25,
+        -5,
+        0,
+        8
+      ],
+      "sha256": "48a4f5747c9ebe413cf196cc452325e2b893ec2b090e2bdacddeed7283fcecfe"
+    },
+    {
+      "kind": 0,
+      "style": 0,
+      "mood": 1,
+      "pose": [
+        25,
+        5,
+        0,
+        14
+      ],
+      "sha256": "f9de1390f82f978155ab1cf240a970430c06b60eb1798db6fda23f5e422b7ec5"
+    },
+    {
+      "kind": 0,
+      "style": 0,
+      "mood": 1,
+      "pose": [
+        12,
+        -3,
+        0.25,
+        12
+      ],
+      "sha256": "2070dbe2262f7b03a49b0bea4ac898555965dd895ee1a0ccd2d69385acef262c"
+    },
+    {
+      "kind": 0,
+      "style": 0,
+      "mood": 1,
+      "pose": [
+        -9,
+        4,
+        0.5,
+        10
+      ],
+      "sha256": "8cb1d0b9f9a81a131c2e3c92cbd04805b75711c094a6a14cad4714a7e15f3181"
+    },
+    {
+      "kind": 0,
+      "style": 0,
+      "mood": 1,
+      "pose": [
+        0,
+        0,
+        0.875,
+        9
+      ],
+      "sha256": "56f3e1183d4e59a0b935e0378c6226c3501bfcbdd2a8af19d83d922d81f2b772"
+    },
+    {
+      "kind": 0,
+      "style": 0,
+      "mood": 1,
+      "pose": [
+        5,
+        -1,
+        1,
+        13
+      ],
+      "sha256": "c65206769723a13afe80c0d925531639ceef9c2eb97eee3b1b542739ec40597f"
+    },
+    {
+      "kind": 0,
+      "style": 0,
+      "mood": 2,
+      "pose": [
+        0,
+        0,
+        0,
+        11
+      ],
+      "sha256": "e356ddd0b684c35833219e3b9feb3278fff0fbe93023ed33b44570092b38748f"
+    },
+    {
+      "kind": 0,
+      "style": 0,
+      "mood": 2,
+      "pose": [
+        -25,
+        -5,
+        0,
+        8
+      ],
+      "sha256": "705b498d6960cb5aa379bebe08219fe8bd41f8f92c3c5782cfcbdbdfba0e4337"
+    },
+    {
+      "kind": 0,
+      "style": 0,
+      "mood": 2,
+      "pose": [
+        25,
+        5,
+        0,
+        14
+      ],
+      "sha256": "08a8229a4a06c381cf70c4059b49efa932cc58bee04c02c3c1512fd68a8caa35"
+    },
+    {
+      "kind": 0,
+      "style": 0,
+      "mood": 2,
+      "pose": [
+        12,
+        -3,
+        0.25,
+        12
+      ],
+      "sha256": "5a6c35849bc546a92c4fb70f718eb27a8e9ace75d3441195bf55a389927b1987"
+    },
+    {
+      "kind": 0,
+      "style": 0,
+      "mood": 2,
+      "pose": [
+        -9,
+        4,
+        0.5,
+        10
+      ],
+      "sha256": "2f4235eb495fe3978fa38f9927103d8f0e913a6e798a551fabaf0ced6d1439fd"
+    },
+    {
+      "kind": 0,
+      "style": 0,
+      "mood": 2,
+      "pose": [
+        0,
+        0,
+        0.875,
+        9
+      ],
+      "sha256": "662bbe8ed59ece7c36f97f74e122dbe0332a78d28ef8ffac1a80469bb8f51086"
+    },
+    {
+      "kind": 0,
+      "style": 0,
+      "mood": 2,
+      "pose": [
+        5,
+        -1,
+        1,
+        13
+      ],
+      "sha256": "c65206769723a13afe80c0d925531639ceef9c2eb97eee3b1b542739ec40597f"
+    },
+    {
+      "kind": 0,
+      "style": 0,
+      "mood": 3,
+      "pose": [
+        0,
+        0,
+        0,
+        11
+      ],
+      "sha256": "94996dd15b9f8eb5872a9551dcce0ee457ac6dc119cd2043731c82a7e9b1475b"
+    },
+    {
+      "kind": 0,
+      "style": 0,
+      "mood": 3,
+      "pose": [
+        -25,
+        -5,
+        0,
+        8
+      ],
+      "sha256": "969e13020d3e63993b43096e05e9ad66e766d8a5a1ceb833fc045b4b3505636f"
+    },
+    {
+      "kind": 0,
+      "style": 0,
+      "mood": 3,
+      "pose": [
+        25,
+        5,
+        0,
+        14
+      ],
+      "sha256": "4b116fb151bc2320bcc91c1941ca65c8ec1756d201ed39b0aa84084b0c2cb2af"
+    },
+    {
+      "kind": 0,
+      "style": 0,
+      "mood": 3,
+      "pose": [
+        12,
+        -3,
+        0.25,
+        12
+      ],
+      "sha256": "51a5660d093d29b6832ffc9cc3d7877af97c9ca41f19affc88da718d5423f2af"
+    },
+    {
+      "kind": 0,
+      "style": 0,
+      "mood": 3,
+      "pose": [
+        -9,
+        4,
+        0.5,
+        10
+      ],
+      "sha256": "8c660cf04b4dd53ba89e9edbed95c8d0f53dffe72358d76a1bdd1abffdc1bea1"
+    },
+    {
+      "kind": 0,
+      "style": 0,
+      "mood": 3,
+      "pose": [
+        0,
+        0,
+        0.875,
+        9
+      ],
+      "sha256": "80e06fce165e13a49d3a6d280b6095415760f35b9639b1a3c6105ac5a87f6163"
+    },
+    {
+      "kind": 0,
+      "style": 0,
+      "mood": 3,
+      "pose": [
+        5,
+        -1,
+        1,
+        13
+      ],
+      "sha256": "c65206769723a13afe80c0d925531639ceef9c2eb97eee3b1b542739ec40597f"
+    },
+    {
+      "kind": 0,
+      "style": 1,
+      "mood": 0,
+      "pose": [
+        0,
+        0,
+        0,
+        11
+      ],
+      "sha256": "9c8b1f3133fd63c8dcedfff9fa1e3777b5f2acdfe71b1188e100790071b9f3cd"
+    },
+    {
+      "kind": 0,
+      "style": 1,
+      "mood": 0,
+      "pose": [
+        -25,
+        -5,
+        0,
+        8
+      ],
+      "sha256": "e8cb4eada476cf7620870c488782d9249149f4f8417f52dc93049af1dfca7f30"
+    },
+    {
+      "kind": 0,
+      "style": 1,
+      "mood": 0,
+      "pose": [
+        25,
+        5,
+        0,
+        14
+      ],
+      "sha256": "3b5aa428e9bd06245329793aa7385385b43e9f4625d01d0d6927dff9b7c0c783"
+    },
+    {
+      "kind": 0,
+      "style": 1,
+      "mood": 0,
+      "pose": [
+        12,
+        -3,
+        0.25,
+        12
+      ],
+      "sha256": "dd72620bfcf054926ac7d63942d097803f937556fcc264bc63e94bef7b2c8146"
+    },
+    {
+      "kind": 0,
+      "style": 1,
+      "mood": 0,
+      "pose": [
+        -9,
+        4,
+        0.5,
+        10
+      ],
+      "sha256": "e548364c9d481f69570e30677370c074e95b17340e40c8e8453109c81de36cd6"
+    },
+    {
+      "kind": 0,
+      "style": 1,
+      "mood": 0,
+      "pose": [
+        0,
+        0,
+        0.875,
+        9
+      ],
+      "sha256": "f0e991c00ba5f01e862c66379f1aa17921f63f0ccb78d188f376132433cd05f0"
+    },
+    {
+      "kind": 0,
+      "style": 1,
+      "mood": 0,
+      "pose": [
+        5,
+        -1,
+        1,
+        13
+      ],
+      "sha256": "c65206769723a13afe80c0d925531639ceef9c2eb97eee3b1b542739ec40597f"
+    },
+    {
+      "kind": 0,
+      "style": 1,
+      "mood": 1,
+      "pose": [
+        0,
+        0,
+        0,
+        11
+      ],
+      "sha256": "0bac49a5f21dd5a20c5c075bbefdbde9ff300839361a72c43f986ecd226a4a21"
+    },
+    {
+      "kind": 0,
+      "style": 1,
+      "mood": 1,
+      "pose": [
+        -25,
+        -5,
+        0,
+        8
+      ],
+      "sha256": "850a216ed485c8be5f770f437075efdd31911be17fda4dedf31c2d9d0b0056c9"
+    },
+    {
+      "kind": 0,
+      "style": 1,
+      "mood": 1,
+      "pose": [
+        25,
+        5,
+        0,
+        14
+      ],
+      "sha256": "78990e3ebcd1e8c4fa7fa511230d6ce6b2f692626ee4725779868c2f13f53422"
+    },
+    {
+      "kind": 0,
+      "style": 1,
+      "mood": 1,
+      "pose": [
+        12,
+        -3,
+        0.25,
+        12
+      ],
+      "sha256": "b8754365af102f66aea358752cb594bb39a95e6afcf894acd6ac4de2ff6e5f3a"
+    },
+    {
+      "kind": 0,
+      "style": 1,
+      "mood": 1,
+      "pose": [
+        -9,
+        4,
+        0.5,
+        10
+      ],
+      "sha256": "94208e34d372812f68c3b5a6e456b36396870a536ff68a3e7e5396859ff041d2"
+    },
+    {
+      "kind": 0,
+      "style": 1,
+      "mood": 1,
+      "pose": [
+        0,
+        0,
+        0.875,
+        9
+      ],
+      "sha256": "5b090886ceb6ba95563bb45d174b7196da2a29b96adf2e0a812796f467f43d3f"
+    },
+    {
+      "kind": 0,
+      "style": 1,
+      "mood": 1,
+      "pose": [
+        5,
+        -1,
+        1,
+        13
+      ],
+      "sha256": "c65206769723a13afe80c0d925531639ceef9c2eb97eee3b1b542739ec40597f"
+    },
+    {
+      "kind": 0,
+      "style": 1,
+      "mood": 2,
+      "pose": [
+        0,
+        0,
+        0,
+        11
+      ],
+      "sha256": "8d4f3ea2e175dbf207b5d3fe2090a6b8e88a076d83e71f3616ca0463f8e1176c"
+    },
+    {
+      "kind": 0,
+      "style": 1,
+      "mood": 2,
+      "pose": [
+        -25,
+        -5,
+        0,
+        8
+      ],
+      "sha256": "3ab8a29c9b065562945225a651bc23aa9eab13309bf98fb2716c9171d4891ca8"
+    },
+    {
+      "kind": 0,
+      "style": 1,
+      "mood": 2,
+      "pose": [
+        25,
+        5,
+        0,
+        14
+      ],
+      "sha256": "e28448d4f9330b498bf1e09d1e0dcf746597956a8bbace1fe1e39b0501f6b9e5"
+    },
+    {
+      "kind": 0,
+      "style": 1,
+      "mood": 2,
+      "pose": [
+        12,
+        -3,
+        0.25,
+        12
+      ],
+      "sha256": "e37f4317f16573bd6846bc9e7b65a776c220951a9ec17ea72d7a93649c3ad529"
+    },
+    {
+      "kind": 0,
+      "style": 1,
+      "mood": 2,
+      "pose": [
+        -9,
+        4,
+        0.5,
+        10
+      ],
+      "sha256": "3052f08fdf9be8cdcdd4870165c4f4b7aac9ece571f4264aefac9b9100473f90"
+    },
+    {
+      "kind": 0,
+      "style": 1,
+      "mood": 2,
+      "pose": [
+        0,
+        0,
+        0.875,
+        9
+      ],
+      "sha256": "b00da09c57b86deb123001fa5ba6403acfda0cf87a3559bdac27d36939b7e56e"
+    },
+    {
+      "kind": 0,
+      "style": 1,
+      "mood": 2,
+      "pose": [
+        5,
+        -1,
+        1,
+        13
+      ],
+      "sha256": "c65206769723a13afe80c0d925531639ceef9c2eb97eee3b1b542739ec40597f"
+    },
+    {
+      "kind": 0,
+      "style": 1,
+      "mood": 3,
+      "pose": [
+        0,
+        0,
+        0,
+        11
+      ],
+      "sha256": "73c5f4213ad89efe518681015cfbae78b8fb270c5940f6514815496e7ba0cdcf"
+    },
+    {
+      "kind": 0,
+      "style": 1,
+      "mood": 3,
+      "pose": [
+        -25,
+        -5,
+        0,
+        8
+      ],
+      "sha256": "39ce72f90969d2ed17dff978423cf8675d758e461a041a3c8bde09f749b03c2f"
+    },
+    {
+      "kind": 0,
+      "style": 1,
+      "mood": 3,
+      "pose": [
+        25,
+        5,
+        0,
+        14
+      ],
+      "sha256": "080c5d5731eb5e35ae7e09e8bed6de394a212e23419e807f7abf7c828d2d7542"
+    },
+    {
+      "kind": 0,
+      "style": 1,
+      "mood": 3,
+      "pose": [
+        12,
+        -3,
+        0.25,
+        12
+      ],
+      "sha256": "3a14564b1ac0d3a0ed594f9b2be9394ba2cec83c3a7df271aacfb5ad0844ae07"
+    },
+    {
+      "kind": 0,
+      "style": 1,
+      "mood": 3,
+      "pose": [
+        -9,
+        4,
+        0.5,
+        10
+      ],
+      "sha256": "312bf6247bed4353b81da87efcf86aa3d01b9d8b4f43b3da9e88488ea0a191ba"
+    },
+    {
+      "kind": 0,
+      "style": 1,
+      "mood": 3,
+      "pose": [
+        0,
+        0,
+        0.875,
+        9
+      ],
+      "sha256": "d475434781d20c935d146d32eea98f292a672e93c2688cfee93b1c191eb1c2af"
+    },
+    {
+      "kind": 0,
+      "style": 1,
+      "mood": 3,
+      "pose": [
+        5,
+        -1,
+        1,
+        13
+      ],
+      "sha256": "c65206769723a13afe80c0d925531639ceef9c2eb97eee3b1b542739ec40597f"
+    },
+    {
+      "kind": 0,
+      "style": 2,
+      "mood": 0,
+      "pose": [
+        0,
+        0,
+        0,
+        11
+      ],
+      "sha256": "4180046d459f8905dafa0493bee9d8c4e44038171a1014e46e337ac0bff9aa32"
+    },
+    {
+      "kind": 0,
+      "style": 2,
+      "mood": 0,
+      "pose": [
+        -25,
+        -5,
+        0,
+        8
+      ],
+      "sha256": "410b53bc899fcb28b95ed05f08d400c4cf609ef496cb9899e8b709fb293d9b4b"
+    },
+    {
+      "kind": 0,
+      "style": 2,
+      "mood": 0,
+      "pose": [
+        25,
+        5,
+        0,
+        14
+      ],
+      "sha256": "c6c9bf6d58e8dfd3cc9d69d6e9faf4f82d6262ffbaced9be0f9734df615b6755"
+    },
+    {
+      "kind": 0,
+      "style": 2,
+      "mood": 0,
+      "pose": [
+        12,
+        -3,
+        0.25,
+        12
+      ],
+      "sha256": "daceae3b0dad2cc4a263edc5d84acb7b2638631da6de4c1c9f5b90240d787bd1"
+    },
+    {
+      "kind": 0,
+      "style": 2,
+      "mood": 0,
+      "pose": [
+        -9,
+        4,
+        0.5,
+        10
+      ],
+      "sha256": "ff9831c4d9881cc4b5da1cf8aa41f5515b6d9c6d09ec2c85e96dc4a4374da02e"
+    },
+    {
+      "kind": 0,
+      "style": 2,
+      "mood": 0,
+      "pose": [
+        0,
+        0,
+        0.875,
+        9
+      ],
+      "sha256": "517dbced0afe66b83727071dc40443ca79a02211f9e598ca7cd5a25bf9b50045"
+    },
+    {
+      "kind": 0,
+      "style": 2,
+      "mood": 0,
+      "pose": [
+        5,
+        -1,
+        1,
+        13
+      ],
+      "sha256": "c65206769723a13afe80c0d925531639ceef9c2eb97eee3b1b542739ec40597f"
+    },
+    {
+      "kind": 0,
+      "style": 2,
+      "mood": 1,
+      "pose": [
+        0,
+        0,
+        0,
+        11
+      ],
+      "sha256": "a345796d79ebe73a51c8aaa83dd74945b975cfe2bc1e936989731bf5d395a13e"
+    },
+    {
+      "kind": 0,
+      "style": 2,
+      "mood": 1,
+      "pose": [
+        -25,
+        -5,
+        0,
+        8
+      ],
+      "sha256": "e4f92d4c338d36293f2666a1558c1c520728d9ced60ca3b1a5b423029fcfc845"
+    },
+    {
+      "kind": 0,
+      "style": 2,
+      "mood": 1,
+      "pose": [
+        25,
+        5,
+        0,
+        14
+      ],
+      "sha256": "7e4bbd5b16eb1a19621859362f738e6f0a91a452e9048904b60840d60a621528"
+    },
+    {
+      "kind": 0,
+      "style": 2,
+      "mood": 1,
+      "pose": [
+        12,
+        -3,
+        0.25,
+        12
+      ],
+      "sha256": "4557127012a2e9c0f584139444d42dd6278105f0d0a9ae20ec39bdd8537fbccb"
+    },
+    {
+      "kind": 0,
+      "style": 2,
+      "mood": 1,
+      "pose": [
+        -9,
+        4,
+        0.5,
+        10
+      ],
+      "sha256": "d176dccb21482aaeb06bc15d342da77e4ed57732fabac726b0dd1bb2f71787b6"
+    },
+    {
+      "kind": 0,
+      "style": 2,
+      "mood": 1,
+      "pose": [
+        0,
+        0,
+        0.875,
+        9
+      ],
+      "sha256": "be031bf063a104f9d3fff84e68afbb9b3ab9a8c16aa6e86be4a6ef1117af17b8"
+    },
+    {
+      "kind": 0,
+      "style": 2,
+      "mood": 1,
+      "pose": [
+        5,
+        -1,
+        1,
+        13
+      ],
+      "sha256": "c65206769723a13afe80c0d925531639ceef9c2eb97eee3b1b542739ec40597f"
+    },
+    {
+      "kind": 0,
+      "style": 2,
+      "mood": 2,
+      "pose": [
+        0,
+        0,
+        0,
+        11
+      ],
+      "sha256": "b5bda1995f46f49fdbeedd5e1f03329ab7de5c785f8c67c631a14fad2a25cd35"
+    },
+    {
+      "kind": 0,
+      "style": 2,
+      "mood": 2,
+      "pose": [
+        -25,
+        -5,
+        0,
+        8
+      ],
+      "sha256": "1a49287dd72c2fc3f9d2fb240d22e31526503ec45e5ca584d61e1654cc6b09a9"
+    },
+    {
+      "kind": 0,
+      "style": 2,
+      "mood": 2,
+      "pose": [
+        25,
+        5,
+        0,
+        14
+      ],
+      "sha256": "b122a4e2394e91697b2d8aeca12e8b149c289cc1ff6faaafd2b958a63dc17a30"
+    },
+    {
+      "kind": 0,
+      "style": 2,
+      "mood": 2,
+      "pose": [
+        12,
+        -3,
+        0.25,
+        12
+      ],
+      "sha256": "697ffae2dd4106b098cafdeab3a1eb1cb92e8ea51f7675bab5dc6f3d3de1ef2a"
+    },
+    {
+      "kind": 0,
+      "style": 2,
+      "mood": 2,
+      "pose": [
+        -9,
+        4,
+        0.5,
+        10
+      ],
+      "sha256": "740467b165eda0fcbfac2d6542c6486881088da2272ae78e4f8b35a719ced702"
+    },
+    {
+      "kind": 0,
+      "style": 2,
+      "mood": 2,
+      "pose": [
+        0,
+        0,
+        0.875,
+        9
+      ],
+      "sha256": "c9c85334b54ef45205db1b8591b723ec8f6457d3162cf8723eacf8a38da3315c"
+    },
+    {
+      "kind": 0,
+      "style": 2,
+      "mood": 2,
+      "pose": [
+        5,
+        -1,
+        1,
+        13
+      ],
+      "sha256": "c65206769723a13afe80c0d925531639ceef9c2eb97eee3b1b542739ec40597f"
+    },
+    {
+      "kind": 0,
+      "style": 2,
+      "mood": 3,
+      "pose": [
+        0,
+        0,
+        0,
+        11
+      ],
+      "sha256": "f7609877938b0e01503d913c659638c452469124dae29afe9c195dad2086a5f9"
+    },
+    {
+      "kind": 0,
+      "style": 2,
+      "mood": 3,
+      "pose": [
+        -25,
+        -5,
+        0,
+        8
+      ],
+      "sha256": "8e01f66219261e54add65406f18213234b9d394c464fdae6bdf3a5336cb21199"
+    },
+    {
+      "kind": 0,
+      "style": 2,
+      "mood": 3,
+      "pose": [
+        25,
+        5,
+        0,
+        14
+      ],
+      "sha256": "67600a083acdb29bec505c987f1aa4bf3f0f848c700f0bde15949004d81c1ef5"
+    },
+    {
+      "kind": 0,
+      "style": 2,
+      "mood": 3,
+      "pose": [
+        12,
+        -3,
+        0.25,
+        12
+      ],
+      "sha256": "07b657ce83037a8b1c11fecd22095ba6e2b0cc7f77324bbccd0709a710cf5e44"
+    },
+    {
+      "kind": 0,
+      "style": 2,
+      "mood": 3,
+      "pose": [
+        -9,
+        4,
+        0.5,
+        10
+      ],
+      "sha256": "3814775c545573cb1547cd604ed3d331ba65823c10a40d3e212d27dc26058157"
+    },
+    {
+      "kind": 0,
+      "style": 2,
+      "mood": 3,
+      "pose": [
+        0,
+        0,
+        0.875,
+        9
+      ],
+      "sha256": "11d2451bc01d428f6a165563265cde278701785e95a8920c4c86a56b8d0da45a"
+    },
+    {
+      "kind": 0,
+      "style": 2,
+      "mood": 3,
+      "pose": [
+        5,
+        -1,
+        1,
+        13
+      ],
+      "sha256": "c65206769723a13afe80c0d925531639ceef9c2eb97eee3b1b542739ec40597f"
+    },
+    {
+      "kind": 1,
+      "style": 0,
+      "mood": 0,
+      "pose": [
+        0,
+        0,
+        0,
+        11
+      ],
+      "sha256": "bdbdb88ae443bbe8979c4c61a0d0d18a85e83dcacafa9a41c02fbbba2a958f90"
+    },
+    {
+      "kind": 1,
+      "style": 0,
+      "mood": 0,
+      "pose": [
+        -25,
+        -5,
+        0,
+        8
+      ],
+      "sha256": "260ab1d260335af61e5db44af9125740d8544464d9ad31f1ea3a56027480197a"
+    },
+    {
+      "kind": 1,
+      "style": 0,
+      "mood": 0,
+      "pose": [
+        25,
+        5,
+        0,
+        14
+      ],
+      "sha256": "95b1e47f80fc0980a586fd715283299ca9b24955e65d3aad5a911fec937fcd47"
+    },
+    {
+      "kind": 1,
+      "style": 0,
+      "mood": 0,
+      "pose": [
+        12,
+        -3,
+        0.25,
+        12
+      ],
+      "sha256": "7c4cc0ef989f6c91e3a20a24805a51f88778a87078f23546ffa212c6e37c9734"
+    },
+    {
+      "kind": 1,
+      "style": 0,
+      "mood": 0,
+      "pose": [
+        -9,
+        4,
+        0.5,
+        10
+      ],
+      "sha256": "a94751897a44660b4dac032786253f235d41f988a280bc7d9b78ae4b7d59221a"
+    },
+    {
+      "kind": 1,
+      "style": 0,
+      "mood": 0,
+      "pose": [
+        0,
+        0,
+        0.875,
+        9
+      ],
+      "sha256": "a8146535f5f6f9c2a3591e89ca66a64c15afb3b3a2fa223264db9f0e6ac1d061"
+    },
+    {
+      "kind": 1,
+      "style": 0,
+      "mood": 0,
+      "pose": [
+        5,
+        -1,
+        1,
+        13
+      ],
+      "sha256": "c65206769723a13afe80c0d925531639ceef9c2eb97eee3b1b542739ec40597f"
+    },
+    {
+      "kind": 1,
+      "style": 0,
+      "mood": 1,
+      "pose": [
+        0,
+        0,
+        0,
+        11
+      ],
+      "sha256": "a7f1460e827a12112a5708095aef4164cd3142dd0c81b391efe585dbc0a67e67"
+    },
+    {
+      "kind": 1,
+      "style": 0,
+      "mood": 1,
+      "pose": [
+        -25,
+        -5,
+        0,
+        8
+      ],
+      "sha256": "787f3f1a362f04589f09ae4fdec8b39169579ee12f33ab3f619b6baf25687cba"
+    },
+    {
+      "kind": 1,
+      "style": 0,
+      "mood": 1,
+      "pose": [
+        25,
+        5,
+        0,
+        14
+      ],
+      "sha256": "7aeae17fd29ba84235c1e87ac64c14cccc77154850e39e6fa5c0b5171160be9e"
+    },
+    {
+      "kind": 1,
+      "style": 0,
+      "mood": 1,
+      "pose": [
+        12,
+        -3,
+        0.25,
+        12
+      ],
+      "sha256": "ca097b822c4b953572243b03f991a56e5869ebe5410553043dc4f8b4a75360c0"
+    },
+    {
+      "kind": 1,
+      "style": 0,
+      "mood": 1,
+      "pose": [
+        -9,
+        4,
+        0.5,
+        10
+      ],
+      "sha256": "df86da05844d74a1208c17e1e6bf66984c4ddb2ecd87c8083de528c88d0a076a"
+    },
+    {
+      "kind": 1,
+      "style": 0,
+      "mood": 1,
+      "pose": [
+        0,
+        0,
+        0.875,
+        9
+      ],
+      "sha256": "fe0e8c09df8a44093e150e09f25cfeb456cb5164ff9e147da1e5a4b5787d410e"
+    },
+    {
+      "kind": 1,
+      "style": 0,
+      "mood": 1,
+      "pose": [
+        5,
+        -1,
+        1,
+        13
+      ],
+      "sha256": "c65206769723a13afe80c0d925531639ceef9c2eb97eee3b1b542739ec40597f"
+    },
+    {
+      "kind": 1,
+      "style": 0,
+      "mood": 2,
+      "pose": [
+        0,
+        0,
+        0,
+        11
+      ],
+      "sha256": "7bc75dce06a7eb000e5944c13b53526eeec1f3d2aef9f25596c537743cc143b8"
+    },
+    {
+      "kind": 1,
+      "style": 0,
+      "mood": 2,
+      "pose": [
+        -25,
+        -5,
+        0,
+        8
+      ],
+      "sha256": "5465d3d6337d1010b0569f28966253cad9bbba9556ae6a8ad0f24092d24febad"
+    },
+    {
+      "kind": 1,
+      "style": 0,
+      "mood": 2,
+      "pose": [
+        25,
+        5,
+        0,
+        14
+      ],
+      "sha256": "286a432937d4d8c921da6205d3e365f8ef71180c64b25fcb274d2010074d0a6d"
+    },
+    {
+      "kind": 1,
+      "style": 0,
+      "mood": 2,
+      "pose": [
+        12,
+        -3,
+        0.25,
+        12
+      ],
+      "sha256": "bf2b7eb31fa66995cc0c99cada95f98652a34d178abbfac3e732f6d39f794232"
+    },
+    {
+      "kind": 1,
+      "style": 0,
+      "mood": 2,
+      "pose": [
+        -9,
+        4,
+        0.5,
+        10
+      ],
+      "sha256": "06917fcf214cd8af7793fb05812fbe21fed565d2ba47bc342709f68791fb2c36"
+    },
+    {
+      "kind": 1,
+      "style": 0,
+      "mood": 2,
+      "pose": [
+        0,
+        0,
+        0.875,
+        9
+      ],
+      "sha256": "ea99352833d73d005204f214617f5ebbda63bbc5ef6683da030e711daccd604c"
+    },
+    {
+      "kind": 1,
+      "style": 0,
+      "mood": 2,
+      "pose": [
+        5,
+        -1,
+        1,
+        13
+      ],
+      "sha256": "c65206769723a13afe80c0d925531639ceef9c2eb97eee3b1b542739ec40597f"
+    },
+    {
+      "kind": 1,
+      "style": 0,
+      "mood": 3,
+      "pose": [
+        0,
+        0,
+        0,
+        11
+      ],
+      "sha256": "f7d19b08a889badb3f14c87f7511baf6390e1360f280ce2bdb2ad4665a551404"
+    },
+    {
+      "kind": 1,
+      "style": 0,
+      "mood": 3,
+      "pose": [
+        -25,
+        -5,
+        0,
+        8
+      ],
+      "sha256": "4d04e3c2cdc26f6539511979759f38402a1f4856086b4bc94702fe706dfada85"
+    },
+    {
+      "kind": 1,
+      "style": 0,
+      "mood": 3,
+      "pose": [
+        25,
+        5,
+        0,
+        14
+      ],
+      "sha256": "a51a3cb7b5f16f5a24e451cb9df68165ff7a2fd7b9064eb633876d0fd84ffd4a"
+    },
+    {
+      "kind": 1,
+      "style": 0,
+      "mood": 3,
+      "pose": [
+        12,
+        -3,
+        0.25,
+        12
+      ],
+      "sha256": "f3207286adc8ecce320f041939a03cc4f03ecaaa905ff6fdad7fbb6749b624ab"
+    },
+    {
+      "kind": 1,
+      "style": 0,
+      "mood": 3,
+      "pose": [
+        -9,
+        4,
+        0.5,
+        10
+      ],
+      "sha256": "11880d72493a33ccbee14612a1004fe26041502ad2972dd783b96dcc6a1ceac8"
+    },
+    {
+      "kind": 1,
+      "style": 0,
+      "mood": 3,
+      "pose": [
+        0,
+        0,
+        0.875,
+        9
+      ],
+      "sha256": "84f67e762b76320ada092be51782decf0f9cb5be15e0dec832ba2aedbd2c478f"
+    },
+    {
+      "kind": 1,
+      "style": 0,
+      "mood": 3,
+      "pose": [
+        5,
+        -1,
+        1,
+        13
+      ],
+      "sha256": "c65206769723a13afe80c0d925531639ceef9c2eb97eee3b1b542739ec40597f"
+    },
+    {
+      "kind": 1,
+      "style": 1,
+      "mood": 0,
+      "pose": [
+        0,
+        0,
+        0,
+        11
+      ],
+      "sha256": "eaca3f7cf590eb472173c16fc9d26e40eba4da417f85463972da6ae5947b02ce"
+    },
+    {
+      "kind": 1,
+      "style": 1,
+      "mood": 0,
+      "pose": [
+        -25,
+        -5,
+        0,
+        8
+      ],
+      "sha256": "184e3d2d49668cdc3fd590620b3efc22528b8e28a5f0d2f9d692b46cb70a14c7"
+    },
+    {
+      "kind": 1,
+      "style": 1,
+      "mood": 0,
+      "pose": [
+        25,
+        5,
+        0,
+        14
+      ],
+      "sha256": "bf2e9db9dfc1a30b4406b451613f16e08678fd605c9c55d66eaa842627fce1fd"
+    },
+    {
+      "kind": 1,
+      "style": 1,
+      "mood": 0,
+      "pose": [
+        12,
+        -3,
+        0.25,
+        12
+      ],
+      "sha256": "1171a270ee81036a4e5624a9bc61125863bf7da6491d2cbad9e33ede00cfaf54"
+    },
+    {
+      "kind": 1,
+      "style": 1,
+      "mood": 0,
+      "pose": [
+        -9,
+        4,
+        0.5,
+        10
+      ],
+      "sha256": "16e01cb512e0eb876f0119332f4f3a533a4a399f1a649520bf220e972f55cd95"
+    },
+    {
+      "kind": 1,
+      "style": 1,
+      "mood": 0,
+      "pose": [
+        0,
+        0,
+        0.875,
+        9
+      ],
+      "sha256": "05d91b0afb3ed6c433a6af2f7c1895f9141b0ec3edb219c8e0c8f7dba890ddef"
+    },
+    {
+      "kind": 1,
+      "style": 1,
+      "mood": 0,
+      "pose": [
+        5,
+        -1,
+        1,
+        13
+      ],
+      "sha256": "c65206769723a13afe80c0d925531639ceef9c2eb97eee3b1b542739ec40597f"
+    },
+    {
+      "kind": 1,
+      "style": 1,
+      "mood": 1,
+      "pose": [
+        0,
+        0,
+        0,
+        11
+      ],
+      "sha256": "36799ffe8543d4bcec97bea54b816497e7021a20c12b156dcc0371212a1a96c7"
+    },
+    {
+      "kind": 1,
+      "style": 1,
+      "mood": 1,
+      "pose": [
+        -25,
+        -5,
+        0,
+        8
+      ],
+      "sha256": "9e60215839b5542aa6f0e426b0a76bf548f92667958895b960b3361ddab3e42d"
+    },
+    {
+      "kind": 1,
+      "style": 1,
+      "mood": 1,
+      "pose": [
+        25,
+        5,
+        0,
+        14
+      ],
+      "sha256": "f8632a51f6fa3b4b2518b9b5051a24d3bb20a72aae00428de7c609aef42fd879"
+    },
+    {
+      "kind": 1,
+      "style": 1,
+      "mood": 1,
+      "pose": [
+        12,
+        -3,
+        0.25,
+        12
+      ],
+      "sha256": "a647cb38dd1bae1ff72ae69e106a5ab581764aa72e912000abb0748c3b6e7fdd"
+    },
+    {
+      "kind": 1,
+      "style": 1,
+      "mood": 1,
+      "pose": [
+        -9,
+        4,
+        0.5,
+        10
+      ],
+      "sha256": "f9289e5415f8f533391fe40f902e0f2f0aa62a3cf3d08c7bd93ffbf1fffd2d6b"
+    },
+    {
+      "kind": 1,
+      "style": 1,
+      "mood": 1,
+      "pose": [
+        0,
+        0,
+        0.875,
+        9
+      ],
+      "sha256": "56820d83b9bf1b584ac74436805c8f2ca6e922fab67776c0ac8e38ef324c122c"
+    },
+    {
+      "kind": 1,
+      "style": 1,
+      "mood": 1,
+      "pose": [
+        5,
+        -1,
+        1,
+        13
+      ],
+      "sha256": "c65206769723a13afe80c0d925531639ceef9c2eb97eee3b1b542739ec40597f"
+    },
+    {
+      "kind": 1,
+      "style": 1,
+      "mood": 2,
+      "pose": [
+        0,
+        0,
+        0,
+        11
+      ],
+      "sha256": "5d40a1d59eab5fd0e28c38ba87c98552c9acb566f35572ca7079334f5a75b859"
+    },
+    {
+      "kind": 1,
+      "style": 1,
+      "mood": 2,
+      "pose": [
+        -25,
+        -5,
+        0,
+        8
+      ],
+      "sha256": "05d30375d7db76a937fcf36df45ab3d211bbf5f1f4c684c49a0cf133a2108c68"
+    },
+    {
+      "kind": 1,
+      "style": 1,
+      "mood": 2,
+      "pose": [
+        25,
+        5,
+        0,
+        14
+      ],
+      "sha256": "2fa9a7443b32abd4a7ef13a0f0062ec4e141bc6025eadfd870920d44d4d9fb50"
+    },
+    {
+      "kind": 1,
+      "style": 1,
+      "mood": 2,
+      "pose": [
+        12,
+        -3,
+        0.25,
+        12
+      ],
+      "sha256": "bad7c5b9903518760ac6e7ab1b52ffd92aaff8c647d13b2b3370ab4a6a513c67"
+    },
+    {
+      "kind": 1,
+      "style": 1,
+      "mood": 2,
+      "pose": [
+        -9,
+        4,
+        0.5,
+        10
+      ],
+      "sha256": "5e745fed50319fa07701576e5cff3cff9e5fa18257561fe070f4de2d8dd5aed0"
+    },
+    {
+      "kind": 1,
+      "style": 1,
+      "mood": 2,
+      "pose": [
+        0,
+        0,
+        0.875,
+        9
+      ],
+      "sha256": "18f4fee65a9d5c88814e6c2ea98e63023e1a33a85e2a7562f67cc51361278c3a"
+    },
+    {
+      "kind": 1,
+      "style": 1,
+      "mood": 2,
+      "pose": [
+        5,
+        -1,
+        1,
+        13
+      ],
+      "sha256": "c65206769723a13afe80c0d925531639ceef9c2eb97eee3b1b542739ec40597f"
+    },
+    {
+      "kind": 1,
+      "style": 1,
+      "mood": 3,
+      "pose": [
+        0,
+        0,
+        0,
+        11
+      ],
+      "sha256": "b069a37200814c43ef8873632412089b7c436e837925ece173424e940a8279f1"
+    },
+    {
+      "kind": 1,
+      "style": 1,
+      "mood": 3,
+      "pose": [
+        -25,
+        -5,
+        0,
+        8
+      ],
+      "sha256": "beae15514b0b30f2449f61cb870c418d6135be892fea1f88c8074732d76d13f7"
+    },
+    {
+      "kind": 1,
+      "style": 1,
+      "mood": 3,
+      "pose": [
+        25,
+        5,
+        0,
+        14
+      ],
+      "sha256": "8168125431673b8b210959f9e611bd25393b39b9d2bb0538efeef75106039d1b"
+    },
+    {
+      "kind": 1,
+      "style": 1,
+      "mood": 3,
+      "pose": [
+        12,
+        -3,
+        0.25,
+        12
+      ],
+      "sha256": "221b57163324b1797999524b8de02e40e978d20a0883b8a83992d014610b3c67"
+    },
+    {
+      "kind": 1,
+      "style": 1,
+      "mood": 3,
+      "pose": [
+        -9,
+        4,
+        0.5,
+        10
+      ],
+      "sha256": "0060ffc5d8ad105be87f5d82f442370a106a3382d82c477805d020aa0cfb9d27"
+    },
+    {
+      "kind": 1,
+      "style": 1,
+      "mood": 3,
+      "pose": [
+        0,
+        0,
+        0.875,
+        9
+      ],
+      "sha256": "f83ab72e74165d4b78713a42e19a77cf096f1dbd42e2fd0413edb0cefa2e6abf"
+    },
+    {
+      "kind": 1,
+      "style": 1,
+      "mood": 3,
+      "pose": [
+        5,
+        -1,
+        1,
+        13
+      ],
+      "sha256": "c65206769723a13afe80c0d925531639ceef9c2eb97eee3b1b542739ec40597f"
+    },
+    {
+      "kind": 1,
+      "style": 2,
+      "mood": 0,
+      "pose": [
+        0,
+        0,
+        0,
+        11
+      ],
+      "sha256": "91a9b97fe4acbcebc50e486fb5505d62038c8186aecc2fb249053e23fb181e13"
+    },
+    {
+      "kind": 1,
+      "style": 2,
+      "mood": 0,
+      "pose": [
+        -25,
+        -5,
+        0,
+        8
+      ],
+      "sha256": "2a86dc5b78e169aa64122479215fc0ad1171c4d1685c2fc3119935dcc78257ae"
+    },
+    {
+      "kind": 1,
+      "style": 2,
+      "mood": 0,
+      "pose": [
+        25,
+        5,
+        0,
+        14
+      ],
+      "sha256": "75524462e9bfaa221ac0fd2e4c57916d903612bf48f451a19c3d3e7505e5714a"
+    },
+    {
+      "kind": 1,
+      "style": 2,
+      "mood": 0,
+      "pose": [
+        12,
+        -3,
+        0.25,
+        12
+      ],
+      "sha256": "aa74e11adf3629b374c318f905969c28367de3f113defd08b38c906920dacb2a"
+    },
+    {
+      "kind": 1,
+      "style": 2,
+      "mood": 0,
+      "pose": [
+        -9,
+        4,
+        0.5,
+        10
+      ],
+      "sha256": "1572b76c1d7260788a873cf89545960d2094311a9de3fed5785066114aa24b4b"
+    },
+    {
+      "kind": 1,
+      "style": 2,
+      "mood": 0,
+      "pose": [
+        0,
+        0,
+        0.875,
+        9
+      ],
+      "sha256": "a6de6770b42f65daa56cd2ae7498d3832fe6aff07f60db16053f1970c5c27fd0"
+    },
+    {
+      "kind": 1,
+      "style": 2,
+      "mood": 0,
+      "pose": [
+        5,
+        -1,
+        1,
+        13
+      ],
+      "sha256": "c65206769723a13afe80c0d925531639ceef9c2eb97eee3b1b542739ec40597f"
+    },
+    {
+      "kind": 1,
+      "style": 2,
+      "mood": 1,
+      "pose": [
+        0,
+        0,
+        0,
+        11
+      ],
+      "sha256": "7ec0d7549b860e1f2e8fef0851d5f771438497f7eb7b533ad0e56915e2ae92a1"
+    },
+    {
+      "kind": 1,
+      "style": 2,
+      "mood": 1,
+      "pose": [
+        -25,
+        -5,
+        0,
+        8
+      ],
+      "sha256": "d8713b211f7e4cdf16dd4f65607bdb06c4a8f6145be48d807e217bab72ff97e4"
+    },
+    {
+      "kind": 1,
+      "style": 2,
+      "mood": 1,
+      "pose": [
+        25,
+        5,
+        0,
+        14
+      ],
+      "sha256": "cf24a649a8a57517dd3dccafa8286a74a31f466d0dc2536f2487571c3ba3f833"
+    },
+    {
+      "kind": 1,
+      "style": 2,
+      "mood": 1,
+      "pose": [
+        12,
+        -3,
+        0.25,
+        12
+      ],
+      "sha256": "e6adf94cf0132cc99b60a6d4539eb98569e9b2783cf7733ecea838162fd21461"
+    },
+    {
+      "kind": 1,
+      "style": 2,
+      "mood": 1,
+      "pose": [
+        -9,
+        4,
+        0.5,
+        10
+      ],
+      "sha256": "2f2240504dfb714b2c3ae8cf264725fa35a21050be56de855a28f0e421164b7c"
+    },
+    {
+      "kind": 1,
+      "style": 2,
+      "mood": 1,
+      "pose": [
+        0,
+        0,
+        0.875,
+        9
+      ],
+      "sha256": "195b0b40e1bf0ac83fa5c426498dd2dd1d954fb5efb2f13d96f9c55bb261df6b"
+    },
+    {
+      "kind": 1,
+      "style": 2,
+      "mood": 1,
+      "pose": [
+        5,
+        -1,
+        1,
+        13
+      ],
+      "sha256": "c65206769723a13afe80c0d925531639ceef9c2eb97eee3b1b542739ec40597f"
+    },
+    {
+      "kind": 1,
+      "style": 2,
+      "mood": 2,
+      "pose": [
+        0,
+        0,
+        0,
+        11
+      ],
+      "sha256": "29ed6b5424c93bd61a8af40ffed0b58be5a4720b314e2837fb493bba8dc4cb3a"
+    },
+    {
+      "kind": 1,
+      "style": 2,
+      "mood": 2,
+      "pose": [
+        -25,
+        -5,
+        0,
+        8
+      ],
+      "sha256": "40f7511c64786452e09f510fb2f60e8869b87214cda8a60d8dc02ff321578d46"
+    },
+    {
+      "kind": 1,
+      "style": 2,
+      "mood": 2,
+      "pose": [
+        25,
+        5,
+        0,
+        14
+      ],
+      "sha256": "eaa7e16484aa38dfd3658bb857973ac95d9abc1bd960f20244442b0025af2d50"
+    },
+    {
+      "kind": 1,
+      "style": 2,
+      "mood": 2,
+      "pose": [
+        12,
+        -3,
+        0.25,
+        12
+      ],
+      "sha256": "1e9c63f8c80317b8e72449a26efcc2a097aa8f812ed738bc09d6c6935643f69e"
+    },
+    {
+      "kind": 1,
+      "style": 2,
+      "mood": 2,
+      "pose": [
+        -9,
+        4,
+        0.5,
+        10
+      ],
+      "sha256": "fb43f58fceb95839b15d2408e1546f11db55a64b4fa62cd12887f9387fb0edae"
+    },
+    {
+      "kind": 1,
+      "style": 2,
+      "mood": 2,
+      "pose": [
+        0,
+        0,
+        0.875,
+        9
+      ],
+      "sha256": "0fdf9108b948d4b417f78989f34a95277b9659e8140431de1121e6ffb0822b3c"
+    },
+    {
+      "kind": 1,
+      "style": 2,
+      "mood": 2,
+      "pose": [
+        5,
+        -1,
+        1,
+        13
+      ],
+      "sha256": "c65206769723a13afe80c0d925531639ceef9c2eb97eee3b1b542739ec40597f"
+    },
+    {
+      "kind": 1,
+      "style": 2,
+      "mood": 3,
+      "pose": [
+        0,
+        0,
+        0,
+        11
+      ],
+      "sha256": "9df6c27e6029ff46839c3d94fcfdd03cd9cd51ac9409c00581d87bcf9f294035"
+    },
+    {
+      "kind": 1,
+      "style": 2,
+      "mood": 3,
+      "pose": [
+        -25,
+        -5,
+        0,
+        8
+      ],
+      "sha256": "297d0a8529be846496cded8c45b7fa45544fe9ff2ecd0beaee64407f981f4315"
+    },
+    {
+      "kind": 1,
+      "style": 2,
+      "mood": 3,
+      "pose": [
+        25,
+        5,
+        0,
+        14
+      ],
+      "sha256": "756b0fede3dcafa6eea9a9e31d2d0230974a4ead3b141cf7cc4484a62bf6dcdd"
+    },
+    {
+      "kind": 1,
+      "style": 2,
+      "mood": 3,
+      "pose": [
+        12,
+        -3,
+        0.25,
+        12
+      ],
+      "sha256": "587b87a414089d06746bee6886caa82ed5f22723d4017a77a8abbd81cf3e1708"
+    },
+    {
+      "kind": 1,
+      "style": 2,
+      "mood": 3,
+      "pose": [
+        -9,
+        4,
+        0.5,
+        10
+      ],
+      "sha256": "a57ae434cf4c0c1579da9ac774dd1e24da61c7b12c211761c49b82d6a3c57b42"
+    },
+    {
+      "kind": 1,
+      "style": 2,
+      "mood": 3,
+      "pose": [
+        0,
+        0,
+        0.875,
+        9
+      ],
+      "sha256": "123d1bd01a4075bb275961bcb765441f8ef54f80bb66764165021ab99d0396ec"
+    },
+    {
+      "kind": 1,
+      "style": 2,
+      "mood": 3,
+      "pose": [
+        5,
+        -1,
+        1,
+        13
+      ],
+      "sha256": "c65206769723a13afe80c0d925531639ceef9c2eb97eee3b1b542739ec40597f"
+    },
+    {
+      "kind": 2,
+      "style": 0,
+      "mood": 0,
+      "pose": [
+        0,
+        0,
+        0,
+        11
+      ],
+      "sha256": "118e07c5b5c70f863b06f8bced64617041dfbe73f8ce114a1683607ea1c4de8e"
+    },
+    {
+      "kind": 2,
+      "style": 0,
+      "mood": 0,
+      "pose": [
+        -25,
+        -5,
+        0,
+        8
+      ],
+      "sha256": "c6b1e2faeca271f66971a9066054355d5dbb7c85b2b314c0fc22311f3d41a4d2"
+    },
+    {
+      "kind": 2,
+      "style": 0,
+      "mood": 0,
+      "pose": [
+        25,
+        5,
+        0,
+        14
+      ],
+      "sha256": "6156fdf83124224fddf685b4bd6fa0bdb668f3a3aa958711401db213fc380a57"
+    },
+    {
+      "kind": 2,
+      "style": 0,
+      "mood": 0,
+      "pose": [
+        12,
+        -3,
+        0.25,
+        12
+      ],
+      "sha256": "84ac284083033a57d1a577fc2dcd2e05c1fa4322cca6f56364e9e4a92f6b7d28"
+    },
+    {
+      "kind": 2,
+      "style": 0,
+      "mood": 0,
+      "pose": [
+        -9,
+        4,
+        0.5,
+        10
+      ],
+      "sha256": "ccf67e7e37b8e444254b0a551216b2f7dea283a1cd565dcd48e92325053fd021"
+    },
+    {
+      "kind": 2,
+      "style": 0,
+      "mood": 0,
+      "pose": [
+        0,
+        0,
+        0.875,
+        9
+      ],
+      "sha256": "2a627e7718f193dc167c129b20e2a25fed5b395dee075d5554a01c8343e624d3"
+    },
+    {
+      "kind": 2,
+      "style": 0,
+      "mood": 0,
+      "pose": [
+        5,
+        -1,
+        1,
+        13
+      ],
+      "sha256": "c65206769723a13afe80c0d925531639ceef9c2eb97eee3b1b542739ec40597f"
+    },
+    {
+      "kind": 2,
+      "style": 0,
+      "mood": 1,
+      "pose": [
+        0,
+        0,
+        0,
+        11
+      ],
+      "sha256": "ce95a7c2988772437deee0e5faff0665a1361427a12b3cdfa5fd3f051110ea1d"
+    },
+    {
+      "kind": 2,
+      "style": 0,
+      "mood": 1,
+      "pose": [
+        -25,
+        -5,
+        0,
+        8
+      ],
+      "sha256": "65e9d62eb53f21ab7e701f344b6c9ca1cd07209dcf1469053cff1e62f2cfcba6"
+    },
+    {
+      "kind": 2,
+      "style": 0,
+      "mood": 1,
+      "pose": [
+        25,
+        5,
+        0,
+        14
+      ],
+      "sha256": "22419bcb71aa7dc3d900be7cd487608343c78a9b0d7dd078675aca73c068e61e"
+    },
+    {
+      "kind": 2,
+      "style": 0,
+      "mood": 1,
+      "pose": [
+        12,
+        -3,
+        0.25,
+        12
+      ],
+      "sha256": "606f04853bdcdfa707cfe218c5744449722165858c850cedae4fccb37710c06a"
+    },
+    {
+      "kind": 2,
+      "style": 0,
+      "mood": 1,
+      "pose": [
+        -9,
+        4,
+        0.5,
+        10
+      ],
+      "sha256": "68d90e3ca8a468680746b4828217083d3afdaa39e26a2f5e1aa4f092aba5c60d"
+    },
+    {
+      "kind": 2,
+      "style": 0,
+      "mood": 1,
+      "pose": [
+        0,
+        0,
+        0.875,
+        9
+      ],
+      "sha256": "ba431997620057f04f4fdf33173e13d48ccfc9b96085f658a657a7558f0b1b85"
+    },
+    {
+      "kind": 2,
+      "style": 0,
+      "mood": 1,
+      "pose": [
+        5,
+        -1,
+        1,
+        13
+      ],
+      "sha256": "c65206769723a13afe80c0d925531639ceef9c2eb97eee3b1b542739ec40597f"
+    },
+    {
+      "kind": 2,
+      "style": 0,
+      "mood": 2,
+      "pose": [
+        0,
+        0,
+        0,
+        11
+      ],
+      "sha256": "0b126935f03a0e18cb82ab497eb553d0ec311ed1ee3e2899852839c966eebeb3"
+    },
+    {
+      "kind": 2,
+      "style": 0,
+      "mood": 2,
+      "pose": [
+        -25,
+        -5,
+        0,
+        8
+      ],
+      "sha256": "292622108d6ba39c747b275cf12e80f9ed18edfafe164af75a9d9832f31f99a7"
+    },
+    {
+      "kind": 2,
+      "style": 0,
+      "mood": 2,
+      "pose": [
+        25,
+        5,
+        0,
+        14
+      ],
+      "sha256": "640c57f241b5f443df614b8ea3391e5086d1307f49962170e9b7211af415ac06"
+    },
+    {
+      "kind": 2,
+      "style": 0,
+      "mood": 2,
+      "pose": [
+        12,
+        -3,
+        0.25,
+        12
+      ],
+      "sha256": "6ff6c7b0ffa17096719e669b55ef724264d897533ab9e00b79b954de1c5ca8eb"
+    },
+    {
+      "kind": 2,
+      "style": 0,
+      "mood": 2,
+      "pose": [
+        -9,
+        4,
+        0.5,
+        10
+      ],
+      "sha256": "343995cb0af30042f9de5f4fdb9e9178f79a07149eada243a23af4819572a6e4"
+    },
+    {
+      "kind": 2,
+      "style": 0,
+      "mood": 2,
+      "pose": [
+        0,
+        0,
+        0.875,
+        9
+      ],
+      "sha256": "ca966d9dc13de729373c5b717955879e5a22a8f1b069536dc187ab5c9501f373"
+    },
+    {
+      "kind": 2,
+      "style": 0,
+      "mood": 2,
+      "pose": [
+        5,
+        -1,
+        1,
+        13
+      ],
+      "sha256": "c65206769723a13afe80c0d925531639ceef9c2eb97eee3b1b542739ec40597f"
+    },
+    {
+      "kind": 2,
+      "style": 0,
+      "mood": 3,
+      "pose": [
+        0,
+        0,
+        0,
+        11
+      ],
+      "sha256": "c1e7dcf5464636030ec9178aaf6177dd0d4ef926b95efe9bad95482b297e43f6"
+    },
+    {
+      "kind": 2,
+      "style": 0,
+      "mood": 3,
+      "pose": [
+        -25,
+        -5,
+        0,
+        8
+      ],
+      "sha256": "887a8fb0cca87b84c1d800e9596a2f2019bab0d1f5f61db4fba35bc3af71e304"
+    },
+    {
+      "kind": 2,
+      "style": 0,
+      "mood": 3,
+      "pose": [
+        25,
+        5,
+        0,
+        14
+      ],
+      "sha256": "e4c82885397f9ad28e9d83024cc8a7a00719d0f52cec5013e1455849b9b611d9"
+    },
+    {
+      "kind": 2,
+      "style": 0,
+      "mood": 3,
+      "pose": [
+        12,
+        -3,
+        0.25,
+        12
+      ],
+      "sha256": "557bda254eb94f43d4195b6db41d3e4748193323d3169b8f77fc89436ee90fba"
+    },
+    {
+      "kind": 2,
+      "style": 0,
+      "mood": 3,
+      "pose": [
+        -9,
+        4,
+        0.5,
+        10
+      ],
+      "sha256": "98e8ee5d83ef57c1c85074b584aa875603a059ef99516e4fab2e72592daa0506"
+    },
+    {
+      "kind": 2,
+      "style": 0,
+      "mood": 3,
+      "pose": [
+        0,
+        0,
+        0.875,
+        9
+      ],
+      "sha256": "14da837a019f9f8a928d79537af3f15c0432b633a9fdda5cb37bfb5b5365220d"
+    },
+    {
+      "kind": 2,
+      "style": 0,
+      "mood": 3,
+      "pose": [
+        5,
+        -1,
+        1,
+        13
+      ],
+      "sha256": "c65206769723a13afe80c0d925531639ceef9c2eb97eee3b1b542739ec40597f"
+    },
+    {
+      "kind": 2,
+      "style": 1,
+      "mood": 0,
+      "pose": [
+        0,
+        0,
+        0,
+        11
+      ],
+      "sha256": "ac4d12956d119f1706a33deec1a4ead0aa02ce7b906e9dd990dc94ec9953d875"
+    },
+    {
+      "kind": 2,
+      "style": 1,
+      "mood": 0,
+      "pose": [
+        -25,
+        -5,
+        0,
+        8
+      ],
+      "sha256": "fd699b2d9fe75b6b11163b69c8052fd0a3368e051e73cf16e956f0e44aeb9a5c"
+    },
+    {
+      "kind": 2,
+      "style": 1,
+      "mood": 0,
+      "pose": [
+        25,
+        5,
+        0,
+        14
+      ],
+      "sha256": "214f27d2eab570d9baeeb66af3bfcd3f593918e3e7ce81455ad6e62024bb27ee"
+    },
+    {
+      "kind": 2,
+      "style": 1,
+      "mood": 0,
+      "pose": [
+        12,
+        -3,
+        0.25,
+        12
+      ],
+      "sha256": "217b03202bcc22fa09f45c68319d1ff086249f2fcb983af446c2ec9218102e95"
+    },
+    {
+      "kind": 2,
+      "style": 1,
+      "mood": 0,
+      "pose": [
+        -9,
+        4,
+        0.5,
+        10
+      ],
+      "sha256": "011c93127c325560a03fc3e1f78d61128fa0538bcdc35e046e07869df5bcaabb"
+    },
+    {
+      "kind": 2,
+      "style": 1,
+      "mood": 0,
+      "pose": [
+        0,
+        0,
+        0.875,
+        9
+      ],
+      "sha256": "8bc58436a7450b5b2c3eb2fd4d78cc4858c81a3f9e155e8f5b448693ba30a4b8"
+    },
+    {
+      "kind": 2,
+      "style": 1,
+      "mood": 0,
+      "pose": [
+        5,
+        -1,
+        1,
+        13
+      ],
+      "sha256": "c65206769723a13afe80c0d925531639ceef9c2eb97eee3b1b542739ec40597f"
+    },
+    {
+      "kind": 2,
+      "style": 1,
+      "mood": 1,
+      "pose": [
+        0,
+        0,
+        0,
+        11
+      ],
+      "sha256": "00d08a8df333915d98dfdd8f0578f1738de699e7c1e6bd88c1c233ead74d882d"
+    },
+    {
+      "kind": 2,
+      "style": 1,
+      "mood": 1,
+      "pose": [
+        -25,
+        -5,
+        0,
+        8
+      ],
+      "sha256": "af7c74ae5a32d9c9269a52553ae300b75e86df1608b28e1a972e6d02962a14ac"
+    },
+    {
+      "kind": 2,
+      "style": 1,
+      "mood": 1,
+      "pose": [
+        25,
+        5,
+        0,
+        14
+      ],
+      "sha256": "d554cc2e4f7eeaea95dccf066d4f170ec5f92759a73b483cf44f46564d25a245"
+    },
+    {
+      "kind": 2,
+      "style": 1,
+      "mood": 1,
+      "pose": [
+        12,
+        -3,
+        0.25,
+        12
+      ],
+      "sha256": "0581fd18c614e347f3261d5a9b967f1486f9000b106b3735033a56bedf1dc802"
+    },
+    {
+      "kind": 2,
+      "style": 1,
+      "mood": 1,
+      "pose": [
+        -9,
+        4,
+        0.5,
+        10
+      ],
+      "sha256": "7c5bbe79d698c95bb239f016aa79316e417aaa31cdc96897e79d5cb0d895e2d0"
+    },
+    {
+      "kind": 2,
+      "style": 1,
+      "mood": 1,
+      "pose": [
+        0,
+        0,
+        0.875,
+        9
+      ],
+      "sha256": "c1031d8078ff9a88a52ad62514e6e2a55884dbeba6f1066850c1221b1a493e60"
+    },
+    {
+      "kind": 2,
+      "style": 1,
+      "mood": 1,
+      "pose": [
+        5,
+        -1,
+        1,
+        13
+      ],
+      "sha256": "c65206769723a13afe80c0d925531639ceef9c2eb97eee3b1b542739ec40597f"
+    },
+    {
+      "kind": 2,
+      "style": 1,
+      "mood": 2,
+      "pose": [
+        0,
+        0,
+        0,
+        11
+      ],
+      "sha256": "5bba41159e17eebbe00943cde640c3753c96e2f6c7fce863686dfe71f89292af"
+    },
+    {
+      "kind": 2,
+      "style": 1,
+      "mood": 2,
+      "pose": [
+        -25,
+        -5,
+        0,
+        8
+      ],
+      "sha256": "a438ea8cec9573a69aebe29f6c12204b457dc59a4e93bba2b4f16b9705c1257c"
+    },
+    {
+      "kind": 2,
+      "style": 1,
+      "mood": 2,
+      "pose": [
+        25,
+        5,
+        0,
+        14
+      ],
+      "sha256": "5587f5219499cb3a7b58c6d8c45bb70febd457e65317a136230e830e4c88cc75"
+    },
+    {
+      "kind": 2,
+      "style": 1,
+      "mood": 2,
+      "pose": [
+        12,
+        -3,
+        0.25,
+        12
+      ],
+      "sha256": "36c8436d66e7bf8be07cb42880a8b951e45c5b09644da61235ac7dda0ec6f4a5"
+    },
+    {
+      "kind": 2,
+      "style": 1,
+      "mood": 2,
+      "pose": [
+        -9,
+        4,
+        0.5,
+        10
+      ],
+      "sha256": "45a526cff0451fa979b3074faad46b2ec16afe174232016181a881d536eb4dbe"
+    },
+    {
+      "kind": 2,
+      "style": 1,
+      "mood": 2,
+      "pose": [
+        0,
+        0,
+        0.875,
+        9
+      ],
+      "sha256": "040a18db99cf5c5e68406cbb97931bc786f3a0183be555aecb4e15473a967c72"
+    },
+    {
+      "kind": 2,
+      "style": 1,
+      "mood": 2,
+      "pose": [
+        5,
+        -1,
+        1,
+        13
+      ],
+      "sha256": "c65206769723a13afe80c0d925531639ceef9c2eb97eee3b1b542739ec40597f"
+    },
+    {
+      "kind": 2,
+      "style": 1,
+      "mood": 3,
+      "pose": [
+        0,
+        0,
+        0,
+        11
+      ],
+      "sha256": "e06ec2b6c7ce2b41c57934a4dc2b0dbd2a2af8003c7b9ae098221d051d0a79f4"
+    },
+    {
+      "kind": 2,
+      "style": 1,
+      "mood": 3,
+      "pose": [
+        -25,
+        -5,
+        0,
+        8
+      ],
+      "sha256": "8066f28632c9f89e77e89481adaee945f5f9c5cf9f427ed30de726a07e3472f4"
+    },
+    {
+      "kind": 2,
+      "style": 1,
+      "mood": 3,
+      "pose": [
+        25,
+        5,
+        0,
+        14
+      ],
+      "sha256": "0592bcec4e61b7f7255a6584b04c7ceadb7b772ec6c5e09ec36a8733a89fda03"
+    },
+    {
+      "kind": 2,
+      "style": 1,
+      "mood": 3,
+      "pose": [
+        12,
+        -3,
+        0.25,
+        12
+      ],
+      "sha256": "39320be7ff5098f16bdeffdc4570783f31db2bb337697595afea05523e073e82"
+    },
+    {
+      "kind": 2,
+      "style": 1,
+      "mood": 3,
+      "pose": [
+        -9,
+        4,
+        0.5,
+        10
+      ],
+      "sha256": "14912baa576b71335fd73ff65b071f6c3273868635f7d46cff76c4fb39bf1892"
+    },
+    {
+      "kind": 2,
+      "style": 1,
+      "mood": 3,
+      "pose": [
+        0,
+        0,
+        0.875,
+        9
+      ],
+      "sha256": "1f8bd3d2b329b2f6399eb8f005e5da28c1dbfc4a02d6278c08ea3881f827091b"
+    },
+    {
+      "kind": 2,
+      "style": 1,
+      "mood": 3,
+      "pose": [
+        5,
+        -1,
+        1,
+        13
+      ],
+      "sha256": "c65206769723a13afe80c0d925531639ceef9c2eb97eee3b1b542739ec40597f"
+    },
+    {
+      "kind": 2,
+      "style": 2,
+      "mood": 0,
+      "pose": [
+        0,
+        0,
+        0,
+        11
+      ],
+      "sha256": "cb8b0df44be31af1707f6c65bf3f168914760627c7956c5164cc8f2dd40edee4"
+    },
+    {
+      "kind": 2,
+      "style": 2,
+      "mood": 0,
+      "pose": [
+        -25,
+        -5,
+        0,
+        8
+      ],
+      "sha256": "6da1210e74954b21c5cd1e1a58909d051a5f4e0ffe6082b4d01c5b907ab297ad"
+    },
+    {
+      "kind": 2,
+      "style": 2,
+      "mood": 0,
+      "pose": [
+        25,
+        5,
+        0,
+        14
+      ],
+      "sha256": "e626eb7ce36adbda79225eb61e550d08983519ce46e8c347f9434c43faa44a40"
+    },
+    {
+      "kind": 2,
+      "style": 2,
+      "mood": 0,
+      "pose": [
+        12,
+        -3,
+        0.25,
+        12
+      ],
+      "sha256": "c7246031b2b5d257f78019f57d80f69ff3973ce4e096e58a55c4744606ef7d64"
+    },
+    {
+      "kind": 2,
+      "style": 2,
+      "mood": 0,
+      "pose": [
+        -9,
+        4,
+        0.5,
+        10
+      ],
+      "sha256": "916c79b286b87a776d9ae80b1fcadb7ed2d985187cf9b65e3a91ed7dd40a5aee"
+    },
+    {
+      "kind": 2,
+      "style": 2,
+      "mood": 0,
+      "pose": [
+        0,
+        0,
+        0.875,
+        9
+      ],
+      "sha256": "e930cd98f5d33574d3a9298a8c06a1e385d93e7ecdbcc26ac2d3788c40a2fee7"
+    },
+    {
+      "kind": 2,
+      "style": 2,
+      "mood": 0,
+      "pose": [
+        5,
+        -1,
+        1,
+        13
+      ],
+      "sha256": "c65206769723a13afe80c0d925531639ceef9c2eb97eee3b1b542739ec40597f"
+    },
+    {
+      "kind": 2,
+      "style": 2,
+      "mood": 1,
+      "pose": [
+        0,
+        0,
+        0,
+        11
+      ],
+      "sha256": "649016b1b2f50341c6000c0af1f673eb9a552d30a68ab418f04bb4efe9fcddbd"
+    },
+    {
+      "kind": 2,
+      "style": 2,
+      "mood": 1,
+      "pose": [
+        -25,
+        -5,
+        0,
+        8
+      ],
+      "sha256": "39924b1f86809a44b8724c958ea7a1bab09163b074b1eba5ab8f2939e421af91"
+    },
+    {
+      "kind": 2,
+      "style": 2,
+      "mood": 1,
+      "pose": [
+        25,
+        5,
+        0,
+        14
+      ],
+      "sha256": "3990d970fcdb193baa0da14bbdae4aac2468dc0b3beb6deac9dab78c3030f4f9"
+    },
+    {
+      "kind": 2,
+      "style": 2,
+      "mood": 1,
+      "pose": [
+        12,
+        -3,
+        0.25,
+        12
+      ],
+      "sha256": "ef50272c9249a47ce7882e93469b0f2b9ce3e7d258df0296918c551ee9e9d4aa"
+    },
+    {
+      "kind": 2,
+      "style": 2,
+      "mood": 1,
+      "pose": [
+        -9,
+        4,
+        0.5,
+        10
+      ],
+      "sha256": "2561c545c970d74fde77c40a0b4c038b070eccc64f9631dfbb37d4cbeb60ad71"
+    },
+    {
+      "kind": 2,
+      "style": 2,
+      "mood": 1,
+      "pose": [
+        0,
+        0,
+        0.875,
+        9
+      ],
+      "sha256": "4ee6348c65475b1cb0f0ca29b4bb11e8f7ac8b5b8dca3adf50814ecd764e32a1"
+    },
+    {
+      "kind": 2,
+      "style": 2,
+      "mood": 1,
+      "pose": [
+        5,
+        -1,
+        1,
+        13
+      ],
+      "sha256": "c65206769723a13afe80c0d925531639ceef9c2eb97eee3b1b542739ec40597f"
+    },
+    {
+      "kind": 2,
+      "style": 2,
+      "mood": 2,
+      "pose": [
+        0,
+        0,
+        0,
+        11
+      ],
+      "sha256": "d596be100bdf6b3e13d7953d67109596fc3482752a486e3af5e240d8465f8be9"
+    },
+    {
+      "kind": 2,
+      "style": 2,
+      "mood": 2,
+      "pose": [
+        -25,
+        -5,
+        0,
+        8
+      ],
+      "sha256": "2e42de741e79205aaad96e237b614a4ab986be4a091863f5e50750ba85725903"
+    },
+    {
+      "kind": 2,
+      "style": 2,
+      "mood": 2,
+      "pose": [
+        25,
+        5,
+        0,
+        14
+      ],
+      "sha256": "0d40fbc1a6a3a9059abf63a14d1bbb871aa0141959a88c4be841511dfa384061"
+    },
+    {
+      "kind": 2,
+      "style": 2,
+      "mood": 2,
+      "pose": [
+        12,
+        -3,
+        0.25,
+        12
+      ],
+      "sha256": "430a0bf4fc9b204d00e747bf119b2f65eae34ac362047a8ad8c5f0908ffb09db"
+    },
+    {
+      "kind": 2,
+      "style": 2,
+      "mood": 2,
+      "pose": [
+        -9,
+        4,
+        0.5,
+        10
+      ],
+      "sha256": "abbe39bfab5637e35de4ec88deef1ef5fea3ac070154d3630ba61cf838fb767c"
+    },
+    {
+      "kind": 2,
+      "style": 2,
+      "mood": 2,
+      "pose": [
+        0,
+        0,
+        0.875,
+        9
+      ],
+      "sha256": "8f413832ac8c22511acbc034711aaf196a1e4cbafa4f5a857297d668a5130672"
+    },
+    {
+      "kind": 2,
+      "style": 2,
+      "mood": 2,
+      "pose": [
+        5,
+        -1,
+        1,
+        13
+      ],
+      "sha256": "c65206769723a13afe80c0d925531639ceef9c2eb97eee3b1b542739ec40597f"
+    },
+    {
+      "kind": 2,
+      "style": 2,
+      "mood": 3,
+      "pose": [
+        0,
+        0,
+        0,
+        11
+      ],
+      "sha256": "f4b5561854417b1faa0afd833ca407b1367478c89d91f764b65f6b320c711f78"
+    },
+    {
+      "kind": 2,
+      "style": 2,
+      "mood": 3,
+      "pose": [
+        -25,
+        -5,
+        0,
+        8
+      ],
+      "sha256": "c7b314998254ccc4cde0cf4f52dd40e7e0bba2136c703382c22b01d8e8698489"
+    },
+    {
+      "kind": 2,
+      "style": 2,
+      "mood": 3,
+      "pose": [
+        25,
+        5,
+        0,
+        14
+      ],
+      "sha256": "1b1a18cec170a45720b3e2c2e23bc4a6c0a055e0fca8bd43cb87620c685debe4"
+    },
+    {
+      "kind": 2,
+      "style": 2,
+      "mood": 3,
+      "pose": [
+        12,
+        -3,
+        0.25,
+        12
+      ],
+      "sha256": "a5c28e614675f49ffb1cb179c8580e739e9fbc0d43016d255281147dc26eac15"
+    },
+    {
+      "kind": 2,
+      "style": 2,
+      "mood": 3,
+      "pose": [
+        -9,
+        4,
+        0.5,
+        10
+      ],
+      "sha256": "441abba64dd04f72b5870db63f875b342c26f9e3102b9eea30419f8ea214187e"
+    },
+    {
+      "kind": 2,
+      "style": 2,
+      "mood": 3,
+      "pose": [
+        0,
+        0,
+        0.875,
+        9
+      ],
+      "sha256": "44e517fb38f399afa1baa87cb86a3c96a870cebb59d3533580eff718f44c1c20"
+    },
+    {
+      "kind": 2,
+      "style": 2,
+      "mood": 3,
+      "pose": [
+        5,
+        -1,
+        1,
+        13
+      ],
+      "sha256": "c65206769723a13afe80c0d925531639ceef9c2eb97eee3b1b542739ec40597f"
+    },
+    {
+      "kind": 3,
+      "style": 0,
+      "mood": 0,
+      "pose": [
+        0,
+        0,
+        0,
+        11
+      ],
+      "sha256": "319f7d7a9b2f0089ddec64cd1dacef48685f8569f37d9e06132ec766fc049250"
+    },
+    {
+      "kind": 3,
+      "style": 0,
+      "mood": 0,
+      "pose": [
+        -25,
+        -5,
+        0,
+        8
+      ],
+      "sha256": "1eb71ceb1b4aeb5f008010c947b9e91d072683b0608cde426fb6d803f042a2b8"
+    },
+    {
+      "kind": 3,
+      "style": 0,
+      "mood": 0,
+      "pose": [
+        25,
+        5,
+        0,
+        14
+      ],
+      "sha256": "640fede3a37db11c0a74daf068e9ae2039d49f10b4a68302ea6b39869754f2cf"
+    },
+    {
+      "kind": 3,
+      "style": 0,
+      "mood": 0,
+      "pose": [
+        12,
+        -3,
+        0.25,
+        12
+      ],
+      "sha256": "cdcd957855bb543cb99a854167480221e043fc7ff12d131b2f489a2cd5e2617c"
+    },
+    {
+      "kind": 3,
+      "style": 0,
+      "mood": 0,
+      "pose": [
+        -9,
+        4,
+        0.5,
+        10
+      ],
+      "sha256": "61883f5a7e0931fa1d68cf0ad7640d20c92a86df16470e26459fe04b053bfdbc"
+    },
+    {
+      "kind": 3,
+      "style": 0,
+      "mood": 0,
+      "pose": [
+        0,
+        0,
+        0.875,
+        9
+      ],
+      "sha256": "34406c054ce6acdc6e65debe53c7dc007689ee7f3745ac0cbbd54b615088570a"
+    },
+    {
+      "kind": 3,
+      "style": 0,
+      "mood": 0,
+      "pose": [
+        5,
+        -1,
+        1,
+        13
+      ],
+      "sha256": "c65206769723a13afe80c0d925531639ceef9c2eb97eee3b1b542739ec40597f"
+    },
+    {
+      "kind": 3,
+      "style": 0,
+      "mood": 1,
+      "pose": [
+        0,
+        0,
+        0,
+        11
+      ],
+      "sha256": "d4a80f2325b8e0f22bcd9dc4a413717d514be78f93bf3e13302d7150c2cf162b"
+    },
+    {
+      "kind": 3,
+      "style": 0,
+      "mood": 1,
+      "pose": [
+        -25,
+        -5,
+        0,
+        8
+      ],
+      "sha256": "74fdb854698b3cbcd465d50144db8c070e2ac58c11d6381ea3d73bd220298cb8"
+    },
+    {
+      "kind": 3,
+      "style": 0,
+      "mood": 1,
+      "pose": [
+        25,
+        5,
+        0,
+        14
+      ],
+      "sha256": "884d9cce1b1b66d48d76bb05eb569e70e72c9dd0006992eff2fba0a7daf89bda"
+    },
+    {
+      "kind": 3,
+      "style": 0,
+      "mood": 1,
+      "pose": [
+        12,
+        -3,
+        0.25,
+        12
+      ],
+      "sha256": "c706968135ef9ebd5a754cd03a38cfef3ea35284e3296ba837e720e5217fb9bf"
+    },
+    {
+      "kind": 3,
+      "style": 0,
+      "mood": 1,
+      "pose": [
+        -9,
+        4,
+        0.5,
+        10
+      ],
+      "sha256": "7289b3cbba3ea5d1bde065319269306d9d37c18e8c638274057723a10e814fd4"
+    },
+    {
+      "kind": 3,
+      "style": 0,
+      "mood": 1,
+      "pose": [
+        0,
+        0,
+        0.875,
+        9
+      ],
+      "sha256": "63dfaa4ad3209682d8d3c5f29a37e10257043f5694ccb18b461787115c92183e"
+    },
+    {
+      "kind": 3,
+      "style": 0,
+      "mood": 1,
+      "pose": [
+        5,
+        -1,
+        1,
+        13
+      ],
+      "sha256": "c65206769723a13afe80c0d925531639ceef9c2eb97eee3b1b542739ec40597f"
+    },
+    {
+      "kind": 3,
+      "style": 0,
+      "mood": 2,
+      "pose": [
+        0,
+        0,
+        0,
+        11
+      ],
+      "sha256": "620c7e15418e15b5592029d44db49219bbd98b370475cc3fc22863fe33ad107e"
+    },
+    {
+      "kind": 3,
+      "style": 0,
+      "mood": 2,
+      "pose": [
+        -25,
+        -5,
+        0,
+        8
+      ],
+      "sha256": "48dcb8d7d51fcb3e73b60bdf14ce98ec2ae77a00733f8de97a8af606feca56c5"
+    },
+    {
+      "kind": 3,
+      "style": 0,
+      "mood": 2,
+      "pose": [
+        25,
+        5,
+        0,
+        14
+      ],
+      "sha256": "2113438238bba3f3f474eb758776c9eed6676dc7e806c2a5b15a765a6813487e"
+    },
+    {
+      "kind": 3,
+      "style": 0,
+      "mood": 2,
+      "pose": [
+        12,
+        -3,
+        0.25,
+        12
+      ],
+      "sha256": "f13e0f7b2554455a9e7d56c5a28261545befa9a2bb63565e97904fd20367c7fd"
+    },
+    {
+      "kind": 3,
+      "style": 0,
+      "mood": 2,
+      "pose": [
+        -9,
+        4,
+        0.5,
+        10
+      ],
+      "sha256": "a2ded328432e31e2e2686df01e1f26f4477aeae619c414f8e8f941146e01d449"
+    },
+    {
+      "kind": 3,
+      "style": 0,
+      "mood": 2,
+      "pose": [
+        0,
+        0,
+        0.875,
+        9
+      ],
+      "sha256": "cc709c69ee67ce44a9cdb7cc38fa941dd3cefd7cabeaf02f2206f0900381883e"
+    },
+    {
+      "kind": 3,
+      "style": 0,
+      "mood": 2,
+      "pose": [
+        5,
+        -1,
+        1,
+        13
+      ],
+      "sha256": "c65206769723a13afe80c0d925531639ceef9c2eb97eee3b1b542739ec40597f"
+    },
+    {
+      "kind": 3,
+      "style": 0,
+      "mood": 3,
+      "pose": [
+        0,
+        0,
+        0,
+        11
+      ],
+      "sha256": "8480c96850fc944c7ad156171d5402e69cceb0bcf9c2b66358a14f6a84428287"
+    },
+    {
+      "kind": 3,
+      "style": 0,
+      "mood": 3,
+      "pose": [
+        -25,
+        -5,
+        0,
+        8
+      ],
+      "sha256": "2a2912b16443b61e7d429db1ced0d42823a56fd3888db27a6165145421f0af20"
+    },
+    {
+      "kind": 3,
+      "style": 0,
+      "mood": 3,
+      "pose": [
+        25,
+        5,
+        0,
+        14
+      ],
+      "sha256": "523bc8fd736e0886b02b87f1b3cebd30baae10910edb8caa331059af79b354b6"
+    },
+    {
+      "kind": 3,
+      "style": 0,
+      "mood": 3,
+      "pose": [
+        12,
+        -3,
+        0.25,
+        12
+      ],
+      "sha256": "4be56ed6afe6728ebd9c5cb05c77d019dc46ee1fdd4206c3ba0b059ffe757f9b"
+    },
+    {
+      "kind": 3,
+      "style": 0,
+      "mood": 3,
+      "pose": [
+        -9,
+        4,
+        0.5,
+        10
+      ],
+      "sha256": "43b4e7cc175889329edf8e2a0b9df308aa35ceab93a97f408e3378eaee1dc79f"
+    },
+    {
+      "kind": 3,
+      "style": 0,
+      "mood": 3,
+      "pose": [
+        0,
+        0,
+        0.875,
+        9
+      ],
+      "sha256": "d821e42e52fb8cd8f9c8243904b098fa18438dc8d7c03ec1d089a33ebbe76ce6"
+    },
+    {
+      "kind": 3,
+      "style": 0,
+      "mood": 3,
+      "pose": [
+        5,
+        -1,
+        1,
+        13
+      ],
+      "sha256": "c65206769723a13afe80c0d925531639ceef9c2eb97eee3b1b542739ec40597f"
+    },
+    {
+      "kind": 3,
+      "style": 1,
+      "mood": 0,
+      "pose": [
+        0,
+        0,
+        0,
+        11
+      ],
+      "sha256": "f91f3ccb160a6e1079f3d33e821010f034d898355fd9fd026e679de5a14b3e68"
+    },
+    {
+      "kind": 3,
+      "style": 1,
+      "mood": 0,
+      "pose": [
+        -25,
+        -5,
+        0,
+        8
+      ],
+      "sha256": "fbb5a08053261034c1079e1f19dfba754a20232f3f0836687c27af2f2980a8b8"
+    },
+    {
+      "kind": 3,
+      "style": 1,
+      "mood": 0,
+      "pose": [
+        25,
+        5,
+        0,
+        14
+      ],
+      "sha256": "078f5ebf7e30378b801e6a726c714b2003163e5b71f77977d8f5db219e4feec3"
+    },
+    {
+      "kind": 3,
+      "style": 1,
+      "mood": 0,
+      "pose": [
+        12,
+        -3,
+        0.25,
+        12
+      ],
+      "sha256": "ea4053dede2639f8cb3cde25c446565bddb9baf583c3b6883b06ecca1330c624"
+    },
+    {
+      "kind": 3,
+      "style": 1,
+      "mood": 0,
+      "pose": [
+        -9,
+        4,
+        0.5,
+        10
+      ],
+      "sha256": "8bb79a5672fd8a3f793eeb13fbd7bf50b8914a9887412c2198bf5442e378e4fb"
+    },
+    {
+      "kind": 3,
+      "style": 1,
+      "mood": 0,
+      "pose": [
+        0,
+        0,
+        0.875,
+        9
+      ],
+      "sha256": "3be6c1a5ec5c0f8df1700c7509476f7c95f037e4c5842c0ec4cbd076a9585993"
+    },
+    {
+      "kind": 3,
+      "style": 1,
+      "mood": 0,
+      "pose": [
+        5,
+        -1,
+        1,
+        13
+      ],
+      "sha256": "c65206769723a13afe80c0d925531639ceef9c2eb97eee3b1b542739ec40597f"
+    },
+    {
+      "kind": 3,
+      "style": 1,
+      "mood": 1,
+      "pose": [
+        0,
+        0,
+        0,
+        11
+      ],
+      "sha256": "55ced5082cc9b24343168ec9d3535937c78a804abb6c0c339715e5b972598cee"
+    },
+    {
+      "kind": 3,
+      "style": 1,
+      "mood": 1,
+      "pose": [
+        -25,
+        -5,
+        0,
+        8
+      ],
+      "sha256": "e4704c20b758cba0d4e2c660aa8834776826b44fb852621f23f00c146e4bd29d"
+    },
+    {
+      "kind": 3,
+      "style": 1,
+      "mood": 1,
+      "pose": [
+        25,
+        5,
+        0,
+        14
+      ],
+      "sha256": "4b1cc4e358385191cc1c97082155a706bbefc5ff8d5f5e39968262cc6a704acb"
+    },
+    {
+      "kind": 3,
+      "style": 1,
+      "mood": 1,
+      "pose": [
+        12,
+        -3,
+        0.25,
+        12
+      ],
+      "sha256": "d095b72c7e72c336144244a75d5aab654653e4a96d41d06f4f83d3664ffdd9e7"
+    },
+    {
+      "kind": 3,
+      "style": 1,
+      "mood": 1,
+      "pose": [
+        -9,
+        4,
+        0.5,
+        10
+      ],
+      "sha256": "8d703ac47f844b5eab7a43ffa92f6f5f880b3a1e268f02f65ee6bf04e6b3f2dc"
+    },
+    {
+      "kind": 3,
+      "style": 1,
+      "mood": 1,
+      "pose": [
+        0,
+        0,
+        0.875,
+        9
+      ],
+      "sha256": "d844f466e2e1c9fc4eff910a2e0f093b6ec5a43cb4158fca95ad9c6a2c8432a5"
+    },
+    {
+      "kind": 3,
+      "style": 1,
+      "mood": 1,
+      "pose": [
+        5,
+        -1,
+        1,
+        13
+      ],
+      "sha256": "c65206769723a13afe80c0d925531639ceef9c2eb97eee3b1b542739ec40597f"
+    },
+    {
+      "kind": 3,
+      "style": 1,
+      "mood": 2,
+      "pose": [
+        0,
+        0,
+        0,
+        11
+      ],
+      "sha256": "d87362f0608e0953cd4093d2a8076226b34cd25aeb208de135a52a4c693d659d"
+    },
+    {
+      "kind": 3,
+      "style": 1,
+      "mood": 2,
+      "pose": [
+        -25,
+        -5,
+        0,
+        8
+      ],
+      "sha256": "4de9fe6e2210a7f7b08a0b330c809cad46a286456933cfd817f7a84860511f34"
+    },
+    {
+      "kind": 3,
+      "style": 1,
+      "mood": 2,
+      "pose": [
+        25,
+        5,
+        0,
+        14
+      ],
+      "sha256": "dca1c579539cfa026249ad2f84032ec0ca14d4b19eeec8a4a81b0c5bca6e0809"
+    },
+    {
+      "kind": 3,
+      "style": 1,
+      "mood": 2,
+      "pose": [
+        12,
+        -3,
+        0.25,
+        12
+      ],
+      "sha256": "e0ca9574a57a350e6a02229d36bbd24c033d93f590f1ba541f3d4d258c2d168e"
+    },
+    {
+      "kind": 3,
+      "style": 1,
+      "mood": 2,
+      "pose": [
+        -9,
+        4,
+        0.5,
+        10
+      ],
+      "sha256": "90726562a21ae5573dc3b40bf5861cca702df4ac4ffb5d8547ae8cfe4e04b231"
+    },
+    {
+      "kind": 3,
+      "style": 1,
+      "mood": 2,
+      "pose": [
+        0,
+        0,
+        0.875,
+        9
+      ],
+      "sha256": "27c6a38f5a76f071d3a8f08cc379dace84ebcf856ecfb49ebb9c725b42c4a366"
+    },
+    {
+      "kind": 3,
+      "style": 1,
+      "mood": 2,
+      "pose": [
+        5,
+        -1,
+        1,
+        13
+      ],
+      "sha256": "c65206769723a13afe80c0d925531639ceef9c2eb97eee3b1b542739ec40597f"
+    },
+    {
+      "kind": 3,
+      "style": 1,
+      "mood": 3,
+      "pose": [
+        0,
+        0,
+        0,
+        11
+      ],
+      "sha256": "1d5662485929945265fd96b9a674e769f3bae535afe21dcee9da149c366b72cb"
+    },
+    {
+      "kind": 3,
+      "style": 1,
+      "mood": 3,
+      "pose": [
+        -25,
+        -5,
+        0,
+        8
+      ],
+      "sha256": "f8ac4e0a0dc5c5e88eacfdf636a050778e31035f9cf6d3e4746ed4e24dd33f17"
+    },
+    {
+      "kind": 3,
+      "style": 1,
+      "mood": 3,
+      "pose": [
+        25,
+        5,
+        0,
+        14
+      ],
+      "sha256": "df58369a7dfe9665d10b903211ef568cc7fde2e7f49ee2817f35c0d0b9a6cdc4"
+    },
+    {
+      "kind": 3,
+      "style": 1,
+      "mood": 3,
+      "pose": [
+        12,
+        -3,
+        0.25,
+        12
+      ],
+      "sha256": "71a14bf06ad986bff072363ba05ca8e8734314298349c6767a3537fcbc0a3619"
+    },
+    {
+      "kind": 3,
+      "style": 1,
+      "mood": 3,
+      "pose": [
+        -9,
+        4,
+        0.5,
+        10
+      ],
+      "sha256": "87fc0e0e4e737132bd7aabdeb7020210c3aad1b69c3cfe883cac093e78aab361"
+    },
+    {
+      "kind": 3,
+      "style": 1,
+      "mood": 3,
+      "pose": [
+        0,
+        0,
+        0.875,
+        9
+      ],
+      "sha256": "5dae529ee4ddebfede91e4370746c59c668dcea543ba7f5a9ff0fef95b78bcae"
+    },
+    {
+      "kind": 3,
+      "style": 1,
+      "mood": 3,
+      "pose": [
+        5,
+        -1,
+        1,
+        13
+      ],
+      "sha256": "c65206769723a13afe80c0d925531639ceef9c2eb97eee3b1b542739ec40597f"
+    },
+    {
+      "kind": 3,
+      "style": 2,
+      "mood": 0,
+      "pose": [
+        0,
+        0,
+        0,
+        11
+      ],
+      "sha256": "b860852c51a9a51b7845caba27a2f49c5d237d86c64443e467ac1f62d8c88545"
+    },
+    {
+      "kind": 3,
+      "style": 2,
+      "mood": 0,
+      "pose": [
+        -25,
+        -5,
+        0,
+        8
+      ],
+      "sha256": "785b3818949fa5a41b2a4aa1ea0c12f38c27d5416c1d692b4022d86745b7885c"
+    },
+    {
+      "kind": 3,
+      "style": 2,
+      "mood": 0,
+      "pose": [
+        25,
+        5,
+        0,
+        14
+      ],
+      "sha256": "1a436bfd5549054621393a7ee52f186b12d6b27e7d4eceb00754dac0780a6d94"
+    },
+    {
+      "kind": 3,
+      "style": 2,
+      "mood": 0,
+      "pose": [
+        12,
+        -3,
+        0.25,
+        12
+      ],
+      "sha256": "329727716c537833a76e5e0f703c8608ebe50b0790c32e279bf7a413afd9e9a7"
+    },
+    {
+      "kind": 3,
+      "style": 2,
+      "mood": 0,
+      "pose": [
+        -9,
+        4,
+        0.5,
+        10
+      ],
+      "sha256": "79a4905486f2dd11f6a71661c6c461f60126328ece7539babba9c2ee93163121"
+    },
+    {
+      "kind": 3,
+      "style": 2,
+      "mood": 0,
+      "pose": [
+        0,
+        0,
+        0.875,
+        9
+      ],
+      "sha256": "089284f8fbd389bf2cc78432a622fbce7a60e4454d3783ac1a08ab788591d1db"
+    },
+    {
+      "kind": 3,
+      "style": 2,
+      "mood": 0,
+      "pose": [
+        5,
+        -1,
+        1,
+        13
+      ],
+      "sha256": "c65206769723a13afe80c0d925531639ceef9c2eb97eee3b1b542739ec40597f"
+    },
+    {
+      "kind": 3,
+      "style": 2,
+      "mood": 1,
+      "pose": [
+        0,
+        0,
+        0,
+        11
+      ],
+      "sha256": "1c6cdc2bbbb252398e2899bd84e3875ef607e349384aa49cfb2b5b479b54f9ce"
+    },
+    {
+      "kind": 3,
+      "style": 2,
+      "mood": 1,
+      "pose": [
+        -25,
+        -5,
+        0,
+        8
+      ],
+      "sha256": "c1f616a0785e93448c6ec1eb1fdd402ced17ea1578af9ce3a945cf946efc9a49"
+    },
+    {
+      "kind": 3,
+      "style": 2,
+      "mood": 1,
+      "pose": [
+        25,
+        5,
+        0,
+        14
+      ],
+      "sha256": "476eb4bd1751ad16e07468b2e419e4dd29377219eb5881d3a68a823981ed38dc"
+    },
+    {
+      "kind": 3,
+      "style": 2,
+      "mood": 1,
+      "pose": [
+        12,
+        -3,
+        0.25,
+        12
+      ],
+      "sha256": "810813a57a7c30853860e84cdd5eb5d955195fa432583e551a7c536adee32745"
+    },
+    {
+      "kind": 3,
+      "style": 2,
+      "mood": 1,
+      "pose": [
+        -9,
+        4,
+        0.5,
+        10
+      ],
+      "sha256": "dcdfeaebc9aa8fbf73678810678e691ecee6082c77123cf232c7faa94f1b90ab"
+    },
+    {
+      "kind": 3,
+      "style": 2,
+      "mood": 1,
+      "pose": [
+        0,
+        0,
+        0.875,
+        9
+      ],
+      "sha256": "8bc751d24bae92494aa8216ffeecc9230d0f17f9e4d16503e9396888b580bedc"
+    },
+    {
+      "kind": 3,
+      "style": 2,
+      "mood": 1,
+      "pose": [
+        5,
+        -1,
+        1,
+        13
+      ],
+      "sha256": "c65206769723a13afe80c0d925531639ceef9c2eb97eee3b1b542739ec40597f"
+    },
+    {
+      "kind": 3,
+      "style": 2,
+      "mood": 2,
+      "pose": [
+        0,
+        0,
+        0,
+        11
+      ],
+      "sha256": "28700914ec72aa6caa2acac58f21b8ef94466039743450edd20ca556866a0dde"
+    },
+    {
+      "kind": 3,
+      "style": 2,
+      "mood": 2,
+      "pose": [
+        -25,
+        -5,
+        0,
+        8
+      ],
+      "sha256": "590884d16900cb81d32d5986c14f6c39ec077966370a03124665ad09f85c5e44"
+    },
+    {
+      "kind": 3,
+      "style": 2,
+      "mood": 2,
+      "pose": [
+        25,
+        5,
+        0,
+        14
+      ],
+      "sha256": "d2ab6371365f7573760dd35e5b28cbeea9b94a83ceb6fbb7368ff90ad1480c42"
+    },
+    {
+      "kind": 3,
+      "style": 2,
+      "mood": 2,
+      "pose": [
+        12,
+        -3,
+        0.25,
+        12
+      ],
+      "sha256": "56f04c18a4c0bf1198350c7b5bfd4ef741cf8b496b296e7c5bfd8e5075b12646"
+    },
+    {
+      "kind": 3,
+      "style": 2,
+      "mood": 2,
+      "pose": [
+        -9,
+        4,
+        0.5,
+        10
+      ],
+      "sha256": "006fa41eaecd1720400cb5b347713921537ccbf1b201426569444d9e9f81e33d"
+    },
+    {
+      "kind": 3,
+      "style": 2,
+      "mood": 2,
+      "pose": [
+        0,
+        0,
+        0.875,
+        9
+      ],
+      "sha256": "0a4898ace8c23231f5f593ece542787c4bbdef1cee592d18e03e254ba32261c1"
+    },
+    {
+      "kind": 3,
+      "style": 2,
+      "mood": 2,
+      "pose": [
+        5,
+        -1,
+        1,
+        13
+      ],
+      "sha256": "c65206769723a13afe80c0d925531639ceef9c2eb97eee3b1b542739ec40597f"
+    },
+    {
+      "kind": 3,
+      "style": 2,
+      "mood": 3,
+      "pose": [
+        0,
+        0,
+        0,
+        11
+      ],
+      "sha256": "ef57918f378269ded7d7d4751ddd38ab55933aa023627b16fcdf73e4cc177680"
+    },
+    {
+      "kind": 3,
+      "style": 2,
+      "mood": 3,
+      "pose": [
+        -25,
+        -5,
+        0,
+        8
+      ],
+      "sha256": "760cf0241d0ac3ad42b5a05ee1d6559ba1a478d560bc87493e574f2efeea3547"
+    },
+    {
+      "kind": 3,
+      "style": 2,
+      "mood": 3,
+      "pose": [
+        25,
+        5,
+        0,
+        14
+      ],
+      "sha256": "710996d3d04bedb5c700caccc9bd18127602b20c1ad0ba2eed9de56a3e4b5388"
+    },
+    {
+      "kind": 3,
+      "style": 2,
+      "mood": 3,
+      "pose": [
+        12,
+        -3,
+        0.25,
+        12
+      ],
+      "sha256": "2f466cce3f59804750186c9091318e3c047ae15bad88c1c10a519db956f859a2"
+    },
+    {
+      "kind": 3,
+      "style": 2,
+      "mood": 3,
+      "pose": [
+        -9,
+        4,
+        0.5,
+        10
+      ],
+      "sha256": "556531419c1c7e8180d182e0a68fc3d7e2c9eb63261422aef42e5398b5bcbcfb"
+    },
+    {
+      "kind": 3,
+      "style": 2,
+      "mood": 3,
+      "pose": [
+        0,
+        0,
+        0.875,
+        9
+      ],
+      "sha256": "a30e904bde8406db672a9b0ec5831db0ea0ebac7e156f572e6df9a2d20f1361d"
+    },
+    {
+      "kind": 3,
+      "style": 2,
+      "mood": 3,
+      "pose": [
+        5,
+        -1,
+        1,
+        13
+      ],
+      "sha256": "c65206769723a13afe80c0d925531639ceef9c2eb97eee3b1b542739ec40597f"
+    },
+    {
+      "kind": 4,
+      "style": 0,
+      "mood": 0,
+      "pose": [
+        0,
+        0,
+        0,
+        11
+      ],
+      "sha256": "f00f03c3953e7641e84fa564e7be84bbb350526136e463b2518c21660f32e2b0"
+    },
+    {
+      "kind": 4,
+      "style": 0,
+      "mood": 0,
+      "pose": [
+        -25,
+        -5,
+        0,
+        8
+      ],
+      "sha256": "16b84629de83849facd016cee668286dc1e2a2092554363c2f1efe37e31d7e00"
+    },
+    {
+      "kind": 4,
+      "style": 0,
+      "mood": 0,
+      "pose": [
+        25,
+        5,
+        0,
+        14
+      ],
+      "sha256": "50305402df6c3e4da21a7d64565df3a7d64006b743e392ceec4823290a758c56"
+    },
+    {
+      "kind": 4,
+      "style": 0,
+      "mood": 0,
+      "pose": [
+        12,
+        -3,
+        0.25,
+        12
+      ],
+      "sha256": "07d6e8425d2500e6edb0bc6a23940a4ca4faa3833d81382b2c7f67235f16c1ad"
+    },
+    {
+      "kind": 4,
+      "style": 0,
+      "mood": 0,
+      "pose": [
+        -9,
+        4,
+        0.5,
+        10
+      ],
+      "sha256": "b7a612a8c970137d3036d0d7aef12b4dcd5dc463dc35e44b34a84e8fbeedd029"
+    },
+    {
+      "kind": 4,
+      "style": 0,
+      "mood": 0,
+      "pose": [
+        0,
+        0,
+        0.875,
+        9
+      ],
+      "sha256": "e79ff1c0485449b8584bac8e3d2803ea4e3c4a6df74f562c22c91715e9255d45"
+    },
+    {
+      "kind": 4,
+      "style": 0,
+      "mood": 0,
+      "pose": [
+        5,
+        -1,
+        1,
+        13
+      ],
+      "sha256": "c65206769723a13afe80c0d925531639ceef9c2eb97eee3b1b542739ec40597f"
+    },
+    {
+      "kind": 4,
+      "style": 0,
+      "mood": 1,
+      "pose": [
+        0,
+        0,
+        0,
+        11
+      ],
+      "sha256": "682eef23cddf5f5afe54174cad3911abc8c0dd2ad6cbc8178c77c3d25f019b5b"
+    },
+    {
+      "kind": 4,
+      "style": 0,
+      "mood": 1,
+      "pose": [
+        -25,
+        -5,
+        0,
+        8
+      ],
+      "sha256": "0373c4f80b3272d518140893dd44dc9778207a0fa43c6a67e80337fe1cb21628"
+    },
+    {
+      "kind": 4,
+      "style": 0,
+      "mood": 1,
+      "pose": [
+        25,
+        5,
+        0,
+        14
+      ],
+      "sha256": "1ee6b5784edbfa7c89259b9c8dd0789881f75106417f0bb8479485e690ef96c9"
+    },
+    {
+      "kind": 4,
+      "style": 0,
+      "mood": 1,
+      "pose": [
+        12,
+        -3,
+        0.25,
+        12
+      ],
+      "sha256": "cb4b3e430a66a3cc6677f3cf49275a85f7b7799c70efa50273551111d492ac25"
+    },
+    {
+      "kind": 4,
+      "style": 0,
+      "mood": 1,
+      "pose": [
+        -9,
+        4,
+        0.5,
+        10
+      ],
+      "sha256": "3a41dbff3b7b40a5f405cb91951c87dd58b2269fdcad8a0a6905875625cf4df4"
+    },
+    {
+      "kind": 4,
+      "style": 0,
+      "mood": 1,
+      "pose": [
+        0,
+        0,
+        0.875,
+        9
+      ],
+      "sha256": "5c753ecac333c62cb82c99fddd3824d5f1827e5276f6db2b59c6af2941eaa988"
+    },
+    {
+      "kind": 4,
+      "style": 0,
+      "mood": 1,
+      "pose": [
+        5,
+        -1,
+        1,
+        13
+      ],
+      "sha256": "c65206769723a13afe80c0d925531639ceef9c2eb97eee3b1b542739ec40597f"
+    },
+    {
+      "kind": 4,
+      "style": 0,
+      "mood": 2,
+      "pose": [
+        0,
+        0,
+        0,
+        11
+      ],
+      "sha256": "52371325e7b6336f24e7cf4580b195f2584f846dce30964dd2f36a12b8e307a5"
+    },
+    {
+      "kind": 4,
+      "style": 0,
+      "mood": 2,
+      "pose": [
+        -25,
+        -5,
+        0,
+        8
+      ],
+      "sha256": "6a473a04db84cf55580309240a7e2ac2d2105ac0ced84c19b19dbf82ec94f656"
+    },
+    {
+      "kind": 4,
+      "style": 0,
+      "mood": 2,
+      "pose": [
+        25,
+        5,
+        0,
+        14
+      ],
+      "sha256": "c0ffd24f96fa4aca91f4fb92b7c0c9054961b6a3c312db2946c245f9adbaa16b"
+    },
+    {
+      "kind": 4,
+      "style": 0,
+      "mood": 2,
+      "pose": [
+        12,
+        -3,
+        0.25,
+        12
+      ],
+      "sha256": "2c7d704dc977e284561c848801d66eed4dd833aba2363ecdb87379c62ede77e3"
+    },
+    {
+      "kind": 4,
+      "style": 0,
+      "mood": 2,
+      "pose": [
+        -9,
+        4,
+        0.5,
+        10
+      ],
+      "sha256": "2745e7d96f965acd4cbc2062ae739b29d8a763ab9db2e135626b24f4bf7f1256"
+    },
+    {
+      "kind": 4,
+      "style": 0,
+      "mood": 2,
+      "pose": [
+        0,
+        0,
+        0.875,
+        9
+      ],
+      "sha256": "0c08dd2c444e12fa6404eff39e2ee1f92e06e0dd4177616d8f9b0dcf1c77dfff"
+    },
+    {
+      "kind": 4,
+      "style": 0,
+      "mood": 2,
+      "pose": [
+        5,
+        -1,
+        1,
+        13
+      ],
+      "sha256": "c65206769723a13afe80c0d925531639ceef9c2eb97eee3b1b542739ec40597f"
+    },
+    {
+      "kind": 4,
+      "style": 0,
+      "mood": 3,
+      "pose": [
+        0,
+        0,
+        0,
+        11
+      ],
+      "sha256": "72902ceac1c919fffc765b1cce462d2c6344a87f816799047593061825516cb4"
+    },
+    {
+      "kind": 4,
+      "style": 0,
+      "mood": 3,
+      "pose": [
+        -25,
+        -5,
+        0,
+        8
+      ],
+      "sha256": "348430a0c9bc79a5e43f555a86a4e6f7f24acecd8d5724f7459aee16d45cfe6d"
+    },
+    {
+      "kind": 4,
+      "style": 0,
+      "mood": 3,
+      "pose": [
+        25,
+        5,
+        0,
+        14
+      ],
+      "sha256": "6a236d607c821a18874de1f40e63fbc4d2513cdfc65d72944de2be1601a6c596"
+    },
+    {
+      "kind": 4,
+      "style": 0,
+      "mood": 3,
+      "pose": [
+        12,
+        -3,
+        0.25,
+        12
+      ],
+      "sha256": "51ae225a2379ad77581f3ac0a37fd62e698f2e41f0a195b2d5fe7c00cb2281db"
+    },
+    {
+      "kind": 4,
+      "style": 0,
+      "mood": 3,
+      "pose": [
+        -9,
+        4,
+        0.5,
+        10
+      ],
+      "sha256": "a1361fc0d812ce3a73b77d97de45dcb677198e93ffcf99f797446dc9f6382ed6"
+    },
+    {
+      "kind": 4,
+      "style": 0,
+      "mood": 3,
+      "pose": [
+        0,
+        0,
+        0.875,
+        9
+      ],
+      "sha256": "afca181fa99633a19445446fdc869081fd3494a2f26ccc69c8913b7fef30525a"
+    },
+    {
+      "kind": 4,
+      "style": 0,
+      "mood": 3,
+      "pose": [
+        5,
+        -1,
+        1,
+        13
+      ],
+      "sha256": "c65206769723a13afe80c0d925531639ceef9c2eb97eee3b1b542739ec40597f"
+    },
+    {
+      "kind": 4,
+      "style": 1,
+      "mood": 0,
+      "pose": [
+        0,
+        0,
+        0,
+        11
+      ],
+      "sha256": "a3554e06e8289b4ed5895d3118a879c45a525ecc70d73d6b620f5637958531b6"
+    },
+    {
+      "kind": 4,
+      "style": 1,
+      "mood": 0,
+      "pose": [
+        -25,
+        -5,
+        0,
+        8
+      ],
+      "sha256": "4b13a70f097ec9643f8f8a28581e743e501193383e74efb3578cd2e6ff67a45d"
+    },
+    {
+      "kind": 4,
+      "style": 1,
+      "mood": 0,
+      "pose": [
+        25,
+        5,
+        0,
+        14
+      ],
+      "sha256": "d9fb6d5c83502df9ed92e7da3b6977a7a6fbcdbc97d600736a3ae9480ff1b28e"
+    },
+    {
+      "kind": 4,
+      "style": 1,
+      "mood": 0,
+      "pose": [
+        12,
+        -3,
+        0.25,
+        12
+      ],
+      "sha256": "5c7d96ded5ec12928a4dd057f76b00f7afef5548bff7fc70068959ebbb4ea783"
+    },
+    {
+      "kind": 4,
+      "style": 1,
+      "mood": 0,
+      "pose": [
+        -9,
+        4,
+        0.5,
+        10
+      ],
+      "sha256": "54584d907e3d3d10195af4b30d98872905c32a034a2dbeafc6e01ca11204a6a5"
+    },
+    {
+      "kind": 4,
+      "style": 1,
+      "mood": 0,
+      "pose": [
+        0,
+        0,
+        0.875,
+        9
+      ],
+      "sha256": "93b939e9215937097f3fbce1a2670804d28c828eef93c0a459742db209f38336"
+    },
+    {
+      "kind": 4,
+      "style": 1,
+      "mood": 0,
+      "pose": [
+        5,
+        -1,
+        1,
+        13
+      ],
+      "sha256": "c65206769723a13afe80c0d925531639ceef9c2eb97eee3b1b542739ec40597f"
+    },
+    {
+      "kind": 4,
+      "style": 1,
+      "mood": 1,
+      "pose": [
+        0,
+        0,
+        0,
+        11
+      ],
+      "sha256": "9640cfde114d81d9a342523b1c6126f6ebf7485051c7c35e05588c08b95b9c8a"
+    },
+    {
+      "kind": 4,
+      "style": 1,
+      "mood": 1,
+      "pose": [
+        -25,
+        -5,
+        0,
+        8
+      ],
+      "sha256": "ecfc4c2d2d7432894d683a3f9e0518e2bec06a3ac5a197069775834e1667e450"
+    },
+    {
+      "kind": 4,
+      "style": 1,
+      "mood": 1,
+      "pose": [
+        25,
+        5,
+        0,
+        14
+      ],
+      "sha256": "f67e40b8b9ae6f9e1b16248dc090760f18dbd45365dc0729f0ca951e40e5a5b8"
+    },
+    {
+      "kind": 4,
+      "style": 1,
+      "mood": 1,
+      "pose": [
+        12,
+        -3,
+        0.25,
+        12
+      ],
+      "sha256": "6c42d6be7eae4b9ceced77bcbd5c7043500cf3b51db5aa89f11f1711ce24e357"
+    },
+    {
+      "kind": 4,
+      "style": 1,
+      "mood": 1,
+      "pose": [
+        -9,
+        4,
+        0.5,
+        10
+      ],
+      "sha256": "e355a5694f72c7f9ef53a808db64531a0ec7a3ac7bb94aaf03076262cbddbd16"
+    },
+    {
+      "kind": 4,
+      "style": 1,
+      "mood": 1,
+      "pose": [
+        0,
+        0,
+        0.875,
+        9
+      ],
+      "sha256": "cc57e07152b365b3c3488ff6a14e27c5f2dde207b16be53631411fc24a617cf7"
+    },
+    {
+      "kind": 4,
+      "style": 1,
+      "mood": 1,
+      "pose": [
+        5,
+        -1,
+        1,
+        13
+      ],
+      "sha256": "c65206769723a13afe80c0d925531639ceef9c2eb97eee3b1b542739ec40597f"
+    },
+    {
+      "kind": 4,
+      "style": 1,
+      "mood": 2,
+      "pose": [
+        0,
+        0,
+        0,
+        11
+      ],
+      "sha256": "1f3fb015ce6d9fbf4404993e542ce0117394dcf1612ceb409401b71e48c34fc8"
+    },
+    {
+      "kind": 4,
+      "style": 1,
+      "mood": 2,
+      "pose": [
+        -25,
+        -5,
+        0,
+        8
+      ],
+      "sha256": "8ee372ee24106e60b4f983c297208d2c2c68ef8d907b1bb6eab291b50ecfb4ee"
+    },
+    {
+      "kind": 4,
+      "style": 1,
+      "mood": 2,
+      "pose": [
+        25,
+        5,
+        0,
+        14
+      ],
+      "sha256": "f3ab31bad43b8e865bfd8ea26b338501521943dcfeb2ac4aeac4ec77d3880966"
+    },
+    {
+      "kind": 4,
+      "style": 1,
+      "mood": 2,
+      "pose": [
+        12,
+        -3,
+        0.25,
+        12
+      ],
+      "sha256": "0934b181b0fd02ee3c05ec0d31c84cbe546a5039ccf456ed02d17c620c0e47b1"
+    },
+    {
+      "kind": 4,
+      "style": 1,
+      "mood": 2,
+      "pose": [
+        -9,
+        4,
+        0.5,
+        10
+      ],
+      "sha256": "d1cf4d0c5219a63d26305efae9e8917b96730cd239eb7f4320af75a23d89c1a7"
+    },
+    {
+      "kind": 4,
+      "style": 1,
+      "mood": 2,
+      "pose": [
+        0,
+        0,
+        0.875,
+        9
+      ],
+      "sha256": "4f94881e053a144da78b9cc5b048e16dcb221755d6eb3432712825e2347233ac"
+    },
+    {
+      "kind": 4,
+      "style": 1,
+      "mood": 2,
+      "pose": [
+        5,
+        -1,
+        1,
+        13
+      ],
+      "sha256": "c65206769723a13afe80c0d925531639ceef9c2eb97eee3b1b542739ec40597f"
+    },
+    {
+      "kind": 4,
+      "style": 1,
+      "mood": 3,
+      "pose": [
+        0,
+        0,
+        0,
+        11
+      ],
+      "sha256": "9f03b4fef5017605d23c43851cbf99e3159969d6259573091038c7e440b842ea"
+    },
+    {
+      "kind": 4,
+      "style": 1,
+      "mood": 3,
+      "pose": [
+        -25,
+        -5,
+        0,
+        8
+      ],
+      "sha256": "e631f0bda67157469002439de226ed0fb480c7ff018a8be3ebfe39ed1a4010f4"
+    },
+    {
+      "kind": 4,
+      "style": 1,
+      "mood": 3,
+      "pose": [
+        25,
+        5,
+        0,
+        14
+      ],
+      "sha256": "7f1e3ff1646b4e679f6b0662b8d021831592da850de5cd8a0e157501fe2d2dbf"
+    },
+    {
+      "kind": 4,
+      "style": 1,
+      "mood": 3,
+      "pose": [
+        12,
+        -3,
+        0.25,
+        12
+      ],
+      "sha256": "753d709c1c4ac5e449952dc76e3ee9a2fe1e37cef73374d8909f578024b80b37"
+    },
+    {
+      "kind": 4,
+      "style": 1,
+      "mood": 3,
+      "pose": [
+        -9,
+        4,
+        0.5,
+        10
+      ],
+      "sha256": "08a00720244f5989b5551c155cadf0a67b2e18289dee50bcd72d2d1222a68e44"
+    },
+    {
+      "kind": 4,
+      "style": 1,
+      "mood": 3,
+      "pose": [
+        0,
+        0,
+        0.875,
+        9
+      ],
+      "sha256": "09f7254c634714c4dc0c813ffdd36ca9b8012b05cba7772a8ff7dc6857be59f8"
+    },
+    {
+      "kind": 4,
+      "style": 1,
+      "mood": 3,
+      "pose": [
+        5,
+        -1,
+        1,
+        13
+      ],
+      "sha256": "c65206769723a13afe80c0d925531639ceef9c2eb97eee3b1b542739ec40597f"
+    },
+    {
+      "kind": 4,
+      "style": 2,
+      "mood": 0,
+      "pose": [
+        0,
+        0,
+        0,
+        11
+      ],
+      "sha256": "9de48c0849fb15e19222b5c48af2f481455a4de546081490072b9ad719186058"
+    },
+    {
+      "kind": 4,
+      "style": 2,
+      "mood": 0,
+      "pose": [
+        -25,
+        -5,
+        0,
+        8
+      ],
+      "sha256": "f5c317280533db6a8b33dfc0461401a28449aed544c76c0b89e05d8fc73c9352"
+    },
+    {
+      "kind": 4,
+      "style": 2,
+      "mood": 0,
+      "pose": [
+        25,
+        5,
+        0,
+        14
+      ],
+      "sha256": "ef4842858ac645bc1245e81b7c3fc2afc40ee0472d393e0ff4f99ddd5190936b"
+    },
+    {
+      "kind": 4,
+      "style": 2,
+      "mood": 0,
+      "pose": [
+        12,
+        -3,
+        0.25,
+        12
+      ],
+      "sha256": "745c1adf343252280e113f33da0f84d8934e25751bece2c1a7faf87ffa49b133"
+    },
+    {
+      "kind": 4,
+      "style": 2,
+      "mood": 0,
+      "pose": [
+        -9,
+        4,
+        0.5,
+        10
+      ],
+      "sha256": "cc694622f8d2fa3931b4154c5b66bce1b2a2b7fc96c9e01bc23e1df22148ddd1"
+    },
+    {
+      "kind": 4,
+      "style": 2,
+      "mood": 0,
+      "pose": [
+        0,
+        0,
+        0.875,
+        9
+      ],
+      "sha256": "3e2f268e89c8909b4ad5866db111c62f879571eea6819773a9a5f5d22f80b427"
+    },
+    {
+      "kind": 4,
+      "style": 2,
+      "mood": 0,
+      "pose": [
+        5,
+        -1,
+        1,
+        13
+      ],
+      "sha256": "c65206769723a13afe80c0d925531639ceef9c2eb97eee3b1b542739ec40597f"
+    },
+    {
+      "kind": 4,
+      "style": 2,
+      "mood": 1,
+      "pose": [
+        0,
+        0,
+        0,
+        11
+      ],
+      "sha256": "17f2fe7a04b25a4efe9e4d201e4e91013544777bd975d74ea0633a62839b7aec"
+    },
+    {
+      "kind": 4,
+      "style": 2,
+      "mood": 1,
+      "pose": [
+        -25,
+        -5,
+        0,
+        8
+      ],
+      "sha256": "e277118cf5187d344452bf4185ed05b194225efc45875abc3754522a255dc76c"
+    },
+    {
+      "kind": 4,
+      "style": 2,
+      "mood": 1,
+      "pose": [
+        25,
+        5,
+        0,
+        14
+      ],
+      "sha256": "d6b8a7d339caa8666635a281ac11be609c1d20774985aacedf3e7a67efd22f67"
+    },
+    {
+      "kind": 4,
+      "style": 2,
+      "mood": 1,
+      "pose": [
+        12,
+        -3,
+        0.25,
+        12
+      ],
+      "sha256": "aba8bf2488f888c67e7a8166e956966c9f228e4672b6f7fb6e7134e433b16d10"
+    },
+    {
+      "kind": 4,
+      "style": 2,
+      "mood": 1,
+      "pose": [
+        -9,
+        4,
+        0.5,
+        10
+      ],
+      "sha256": "862ac84bd0bccfefa02a8063f7b591f3b5810983522ec105c998cd7f59939656"
+    },
+    {
+      "kind": 4,
+      "style": 2,
+      "mood": 1,
+      "pose": [
+        0,
+        0,
+        0.875,
+        9
+      ],
+      "sha256": "74fa9d8c881b5c4de4a4656b058a146604207c2a0d3a4ac4d5b9cdd555749581"
+    },
+    {
+      "kind": 4,
+      "style": 2,
+      "mood": 1,
+      "pose": [
+        5,
+        -1,
+        1,
+        13
+      ],
+      "sha256": "c65206769723a13afe80c0d925531639ceef9c2eb97eee3b1b542739ec40597f"
+    },
+    {
+      "kind": 4,
+      "style": 2,
+      "mood": 2,
+      "pose": [
+        0,
+        0,
+        0,
+        11
+      ],
+      "sha256": "3612d69208bd95bbbcfe3ce113fd39d458d405576256fdbe43ba094ce7b4e3c8"
+    },
+    {
+      "kind": 4,
+      "style": 2,
+      "mood": 2,
+      "pose": [
+        -25,
+        -5,
+        0,
+        8
+      ],
+      "sha256": "25d9acb4646da2ada9acc95d408958a7206367949e114d9437c154c6bdeca9fc"
+    },
+    {
+      "kind": 4,
+      "style": 2,
+      "mood": 2,
+      "pose": [
+        25,
+        5,
+        0,
+        14
+      ],
+      "sha256": "b66aee58a3b7f07717bd95125730c4bfba2d3275114c8053ed72e30e2ce4886f"
+    },
+    {
+      "kind": 4,
+      "style": 2,
+      "mood": 2,
+      "pose": [
+        12,
+        -3,
+        0.25,
+        12
+      ],
+      "sha256": "5676048f1b7005101f7cc783eb09c039262eb4232549d89f550bd68cf16fc3d0"
+    },
+    {
+      "kind": 4,
+      "style": 2,
+      "mood": 2,
+      "pose": [
+        -9,
+        4,
+        0.5,
+        10
+      ],
+      "sha256": "9afab694b4ab4c0e7249d9be9bcc041250257b7038057cf2cb05900c098a92c2"
+    },
+    {
+      "kind": 4,
+      "style": 2,
+      "mood": 2,
+      "pose": [
+        0,
+        0,
+        0.875,
+        9
+      ],
+      "sha256": "877bcdd459039ed069406dbc749775d27fb81004ce4a1ddc8de3b2c66dbbb2b5"
+    },
+    {
+      "kind": 4,
+      "style": 2,
+      "mood": 2,
+      "pose": [
+        5,
+        -1,
+        1,
+        13
+      ],
+      "sha256": "c65206769723a13afe80c0d925531639ceef9c2eb97eee3b1b542739ec40597f"
+    },
+    {
+      "kind": 4,
+      "style": 2,
+      "mood": 3,
+      "pose": [
+        0,
+        0,
+        0,
+        11
+      ],
+      "sha256": "935cdc5b05b7ebf1a6b06bfd20b8cc1d83d591accc402536dd50679138a479f9"
+    },
+    {
+      "kind": 4,
+      "style": 2,
+      "mood": 3,
+      "pose": [
+        -25,
+        -5,
+        0,
+        8
+      ],
+      "sha256": "ec2e03e2e518fb8f21f5be11634b7b3500b170d7eeee87a8a0a2a5f91438c137"
+    },
+    {
+      "kind": 4,
+      "style": 2,
+      "mood": 3,
+      "pose": [
+        25,
+        5,
+        0,
+        14
+      ],
+      "sha256": "64578d96fdc6207db76842f6475baaa79e7609c8de81e079f024d16a1e24f774"
+    },
+    {
+      "kind": 4,
+      "style": 2,
+      "mood": 3,
+      "pose": [
+        12,
+        -3,
+        0.25,
+        12
+      ],
+      "sha256": "477035c5fdd41346a3605ac94026e450653fce5cba87f8518dbf43f0990521da"
+    },
+    {
+      "kind": 4,
+      "style": 2,
+      "mood": 3,
+      "pose": [
+        -9,
+        4,
+        0.5,
+        10
+      ],
+      "sha256": "a4fab357e0fbec57a20eb3ee5e1f31d9156bf4b5800fc4cffa3ca9ebd7dd7fdd"
+    },
+    {
+      "kind": 4,
+      "style": 2,
+      "mood": 3,
+      "pose": [
+        0,
+        0,
+        0.875,
+        9
+      ],
+      "sha256": "c7883b0300a9feab9d32cf92b643540dce9a3a8d3657bef1ad8b713c7ef8268f"
+    },
+    {
+      "kind": 4,
+      "style": 2,
+      "mood": 3,
+      "pose": [
+        5,
+        -1,
+        1,
+        13
+      ],
+      "sha256": "c65206769723a13afe80c0d925531639ceef9c2eb97eee3b1b542739ec40597f"
+    }
+  ]
+}

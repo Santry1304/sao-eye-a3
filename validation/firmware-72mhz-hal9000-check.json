@@ -1,0 +1,327 @@
+{
+  "status": "PASS",
+  "method": "CPython with simulated MicroPython and calibrated LCD peripherals",
+  "test_count": 72,
+  "checks": {
+    "firmware": [
+      {
+        "check": "render",
+        "status": "PASS"
+      },
+      {
+        "check": "second_button",
+        "status": "PASS"
+      },
+      {
+        "check": "second_button_edges",
+        "status": "PASS"
+      },
+      {
+        "check": "second_button_hold_and_boot",
+        "status": "PASS"
+      },
+      {
+        "check": "second_button_blocks_save",
+        "status": "PASS"
+      },
+      {
+        "check": "display_profile",
+        "status": "PASS"
+      },
+      {
+        "check": "display",
+        "status": "PASS"
+      },
+      {
+        "check": "changed_lcd_rows",
+        "status": "PASS"
+      },
+      {
+        "check": "fixation_frame_rate",
+        "status": "PASS"
+      },
+      {
+        "check": "spi_rate",
+        "status": "PASS"
+      },
+      {
+        "check": "neopixel_off",
+        "status": "PASS"
+      },
+      {
+        "check": "backlight_startup",
+        "status": "PASS"
+      },
+      {
+        "check": "main_blink",
+        "status": "PASS"
+      },
+      {
+        "check": "blink_offsets",
+        "status": "PASS"
+      },
+      {
+        "check": "button_debounce",
+        "status": "PASS"
+      },
+      {
+        "check": "long_press",
+        "status": "PASS"
+      },
+      {
+        "check": "boot_selftest",
+        "status": "PASS"
+      },
+      {
+        "check": "tick_wrap",
+        "status": "PASS"
+      },
+      {
+        "check": "overrun",
+        "status": "PASS"
+      },
+      {
+        "check": "double_press",
+        "status": "PASS"
+      },
+      {
+        "check": "separated_singles",
+        "status": "PASS"
+      },
+      {
+        "check": "double_then_hold",
+        "status": "PASS"
+      },
+      {
+        "check": "settings_roundtrip",
+        "status": "PASS"
+      },
+      {
+        "check": "settings_quiet_period",
+        "status": "PASS"
+      },
+      {
+        "check": "bad_settings",
+        "status": "PASS"
+      },
+      {
+        "check": "moods",
+        "status": "PASS"
+      },
+      {
+        "check": "gaze_fixations",
+        "status": "PASS"
+      },
+      {
+        "check": "settings_replace_failure",
+        "status": "PASS"
+      },
+      {
+        "check": "button_boundaries",
+        "status": "PASS"
+      },
+      {
+        "check": "settings_trailing_garbage",
+        "status": "PASS"
+      },
+      {
+        "check": "slow_blink_closure",
+        "status": "PASS"
+      },
+      {
+        "check": "triple_press",
+        "status": "PASS"
+      },
+      {
+        "check": "triple_button_edges",
+        "status": "PASS"
+      },
+      {
+        "check": "pupil_geometry",
+        "status": "PASS"
+      },
+      {
+        "check": "pupil_combinations",
+        "status": "PASS"
+      },
+      {
+        "check": "settings_migration",
+        "status": "PASS"
+      },
+      {
+        "check": "expressive_lids",
+        "status": "PASS"
+      },
+      {
+        "check": "sleepy_blink",
+        "status": "PASS"
+      },
+      {
+        "check": "alien_three_pupils",
+        "status": "PASS"
+      },
+      {
+        "check": "coder_redness_and_restore",
+        "status": "PASS"
+      },
+      {
+        "check": "new_characters_persist",
+        "status": "PASS"
+      },
+      {
+        "check": "hal_artwork_and_pulse",
+        "status": "PASS"
+      },
+      {
+        "check": "base_animation_timing",
+        "status": "PASS"
+      },
+      {
+        "check": "three_separate_irises",
+        "status": "PASS"
+      },
+      {
+        "check": "coder_vessels_follow_gaze",
+        "status": "PASS"
+      }
+    ],
+    "personality": [
+      {
+        "check": "joint_clicks",
+        "status": "PASS"
+      },
+      {
+        "check": "character_motion",
+        "status": "PASS"
+      },
+      {
+        "check": "attention_memory_and_recovery",
+        "status": "PASS"
+      },
+      {
+        "check": "interruption_and_slow_frames",
+        "status": "PASS"
+      },
+      {
+        "check": "expression_and_alien_render",
+        "status": "PASS"
+      },
+      {
+        "check": "main_reaction_no_settings_writes",
+        "status": "PASS"
+      },
+      {
+        "check": "auxiliary_frame_invalidation",
+        "status": "PASS"
+      }
+    ],
+    "shows": [
+      {
+        "check": "long_chord",
+        "status": "PASS"
+      },
+      {
+        "check": "demo_cycle_and_closed_switch",
+        "status": "PASS"
+      },
+      {
+        "check": "demo_persistence_and_exit",
+        "status": "PASS"
+      },
+      {
+        "check": "easter_render_and_recovery",
+        "status": "PASS"
+      },
+      {
+        "check": "main_easter_and_interruptions",
+        "status": "PASS"
+      },
+      {
+        "check": "show_cache_invalidation",
+        "status": "PASS"
+      }
+    ],
+    "lifelike": [
+      {
+        "check": "identity_temperament",
+        "status": "PASS"
+      },
+      {
+        "check": "transition_closure_and_retarget",
+        "status": "PASS"
+      },
+      {
+        "check": "mood_morph",
+        "status": "PASS"
+      },
+      {
+        "check": "main_selection_and_identity",
+        "status": "PASS"
+      },
+      {
+        "check": "projection_and_clipping",
+        "status": "PASS"
+      },
+      {
+        "check": "rare_stories",
+        "status": "PASS"
+      },
+      {
+        "check": "story_overlay_cache_and_cancel",
+        "status": "PASS"
+      },
+      {
+        "check": "demo_restore_and_queued_attention",
+        "status": "PASS"
+      }
+    ],
+    "optimization": [
+      {
+        "check": "check_idle_and_labels",
+        "status": "PASS"
+      },
+      {
+        "check": "check_visual_baseline",
+        "status": "PASS"
+      },
+      {
+        "check": "check_cached_textures",
+        "status": "PASS"
+      },
+      {
+        "check": "check_bad_texture_fallback",
+        "status": "PASS"
+      },
+      {
+        "check": "check_loop_equivalence",
+        "status": "PASS"
+      },
+      {
+        "check": "check_device_probe",
+        "status": "PASS"
+      }
+    ]
+  },
+  "cpu_hz": 72000000,
+  "character_count": 6,
+  "brightness_cycle_percent": [
+    25,
+    50,
+    75,
+    100
+  ],
+  "brightness_persisted_index_percent": [
+    25,
+    50,
+    100,
+    75
+  ],
+  "base_pause_multiplier": 1.0,
+  "habit_and_hal_pulse_duration_multiplier": 1.25,
+  "hardware_tested": false,
+  "partial_write_equivalence": 32,
+  "release_date": "2026-12-06",
+  "hal_lens_horizontal_scale": 1.055,
+  "hal_transition_blink": false,
+  "hal_long_press": "double_pulse"
+}
