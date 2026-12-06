@@ -1,8 +1,12 @@
 # SAO Eye A3
 
-[Русский](README.md)
+[Русский](README.md) · [Project on Hackaday.io](https://hackaday.io/project/207589-sao-eye-a3-animated-badge-eye)
 
-**SAO Eye A3 is an animated eye for a conference badge.** It glances around, blinks, and occasionally acts out a short scene. Two buttons let the wearer change characters, moods, and colors, or get a reaction from the eye.
+**SAO Eye A3 is an animated eye for a conference badge.** It plugs into a six-pin Simple Add-On (SAO) header and gets 3.3 V power from the badge. The eye blinks, looks around, and occasionally acts out a short scene. Two buttons control its character, mood, palette, and brightness.
+
+![A powered SAO Eye A3 mounted on a conference badge](docs/photos/sao-eye-a3-on-badge.jpg)
+
+## Demo
 
 ![All six SAO Eye A3 characters, presets and reactions in one GIF](validation/sao-eye-a3-modes.gif)
 
@@ -13,7 +17,7 @@ The preview shows all six characters, four moods, three palettes per character, 
 - **Human** glances and blinks, adjusting its expression to the selected mood.
 - **Cat** watches through a vertical slit pupil and snaps its gaze sideways.
 - **Robot** changes its hexagonal aperture as it refocuses.
-- **Alien** has three independently moving irises. In one scene, the irises glance at each other and jostle for space.
+- **Alien** has three independently moving irises. One keeps wandering off, and the other two exchange glances and nudge it back. The scene stores 34 key poses in 714 bytes. The firmware calculates the motion between poses as it draws each frame.
 - **Coder** reads line by line. Visible blood vessels move with the eye.
 - **HAL 9000** keeps its lens fixed and pulses the light at its center.
 
@@ -24,6 +28,10 @@ The first five characters use four moods — normal, curious, sleepy, and angry 
 A custom **40 × 38 mm** carrier holds a Waveshare RP2040‑Zero, a **0.96-inch, 160 × 80** SPI color display, and two buttons. It connects through the badge’s six-pin SAO header. Two 3D-printed parts hold the screen. An optional four-arm frame holds an oval glass cabochon over it.
 
 The **72 MHz MicroPython** firmware uses precomputed textures and sends changed scanlines to the display. Each board gets slightly different movement and timing from its device ID. Character, mood, palette, and brightness are saved between sessions.
+
+| Back of the PCB | Cabochon in its printed frame |
+| --- | --- |
+| ![The RP2040-Zero on the back of the PCB](docs/photos/sao-eye-a3-pcb-back.jpg) | ![The cabochon in its printed frame with two buttons below the display](docs/photos/sao-eye-a3-cabochon.jpg) |
 
 ## Build one
 
