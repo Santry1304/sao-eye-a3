@@ -33,9 +33,11 @@ python scripts/test_optimizations.py
 python scripts/test_personality.py
 python scripts/test_shows.py
 python scripts/test_lifelike.py
+python scripts/preview_modes.py
 python tools/usb-updater/build.py
 ```
 
-`build_textures.py` rebuilds `firmware/eye-textures-v1.bin` from `eye.py`. If you change the alien scene in [alien_story.json](../scripts/alien_story.json), run `python scripts/build_alien_story.py` to update the packed timeline in `eye.py`. The USB updater build embeds the current application files and their SHA‑256 values in the standalone HTML.
+`build_textures.py` rebuilds `firmware/eye-textures-v1.bin` from `eye.py`. If you change the alien scene in [alien_story.json](../scripts/alien_story.json), run `python scripts/build_alien_story.py` to update the packed timeline in `eye.py`. `preview_modes.py` generates the overview GIF from the firmware renderer.
+The USB updater build embeds the current application files and their SHA‑256 values in the standalone HTML.
 
 Hardware references: [Waveshare RP2040‑Zero](https://www.waveshare.com/wiki/RP2040-Zero), [MSP0961 LCD](https://www.lcdwiki.com/0.96inch_IPS_Module), and [TPS2553](https://www.ti.com/product/TPS2553).

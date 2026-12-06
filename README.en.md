@@ -2,18 +2,35 @@
 
 [Русский](README.md)
 
-**An animated electronic eye for a conference badge.** A 40 × 38 mm carrier board holds a Waveshare RP2040‑Zero, a 0.96-inch 160 × 80 color display, and two buttons. It reacts to taps, changes expression, and plays short scenes. HAL 9000 mode keeps the lens still and pulses the light at its center.
+**SAO Eye A3 is an animated eye for a conference badge.** It glances around, blinks, and occasionally acts out a short scene. Two buttons let the wearer change characters, moods, and colors, or get a reaction from the eye.
 
-![HAL 9000 firmware preview](validation/hal9000-preview.gif)
+![All six SAO Eye A3 characters, presets and reactions in one GIF](validation/sao-eye-a3-modes.gif)
 
-The six characters include human, cat, robot, alien, coder, and HAL 9000. The alien has three independent irises. The firmware runs at 72 MHz, sends changed scanlines to the display, and offers four backlight levels. The LCD mount and the optional holder for a 29.9 × 19.9 mm oval cabochon are 3D printable.
+The preview shows all six characters, four moods, three palettes per character, occasional scenes, and both two-button reactions. It ends with the four backlight levels. The firmware renders the frames; backlight intensity is approximated.
+
+## Six characters
+
+- **Human** glances and blinks, adjusting its expression to the selected mood.
+- **Cat** watches through a vertical slit pupil and snaps its gaze sideways.
+- **Robot** changes its hexagonal aperture as it refocuses.
+- **Alien** has three independently moving irises. In one scene, the irises glance at each other and jostle for space.
+- **Coder** reads line by line. Visible blood vessels move with the eye.
+- **HAL 9000** keeps its lens fixed and pulses the light at its center.
+
+The first five characters use four moods — normal, curious, sleepy, and angry — and blue, amber, or green palettes. HAL has three shades of red. Demo mode cycles through the presets. Holding both buttons starts a short hidden animation.
+
+## Inside the badge add-on
+
+A custom **40 × 38 mm** carrier holds a Waveshare RP2040‑Zero, a **0.96-inch, 160 × 80** SPI color display, and two buttons. It connects through the badge’s six-pin SAO header. Two 3D-printed parts hold the screen. An optional four-arm frame holds an oval glass cabochon over it.
+
+The **72 MHz MicroPython** firmware uses precomputed textures and sends changed scanlines to the display. Each board gets slightly different movement and timing from its device ID. Character, mood, palette, and brightness are saved between sessions.
 
 ## Build one
 
-1. **Order the board.** Open the [editable KiCad project](hardware/sao-eye-a3.kicad_pro), or send the [Gerber ZIP](manufacturing/SAO_EYE_A3_Gerber.zip) and [fabrication instructions](manufacturing/ORDER_TO_FACTORY_EN.txt) to your board house.
-2. **Get the parts and assemble.** Follow the [English build guide](docs/BUILD.en.md), [schematic](docs/schematic_A3.pdf), and [parts list](BOM.en.md). The [illustrated assembly guide](docs/assembly-guide-ru.pdf) is in Russian. The [exploded view](docs/assembly-exploded.png) shows how the hardware and printed parts fit together.
-3. **Print the mount.** Print the [LCD tray](mechanical/tray.stl) and [retainer](mechanical/retainer.stl). The [optional lens holder](mechanical/cabochon/README.md) includes the fitting notes, STL, and editable OpenSCAD file.
-4. **Install MicroPython and the application.** Use the [pinned UF2 download script](firmware/get_micropython.py) and the [five application files](firmware/). The [USB updater](tools/usb-updater/README.md) is available for a board already running A3 ECO.
+1. **Order the board and parts.** Open the [editable KiCad project](hardware/sao-eye-a3.kicad_pro) or send the [Gerber ZIP](manufacturing/SAO_EYE_A3_Gerber.zip) and [fabrication instructions](manufacturing/ORDER_TO_FACTORY_EN.txt) to your board house. The [English BOM](BOM.en.md) lists the parts for one board.
+2. **Assemble.** Follow the [English build guide](docs/BUILD.en.md), [schematic](docs/schematic_A3.pdf), and [exploded view](docs/assembly-exploded.png). The [illustrated assembly PDF](docs/assembly-guide-ru.pdf) is in Russian.
+3. **Print the mount.** Print the [LCD tray](mechanical/tray.stl) and [retainer](mechanical/retainer.stl), and optionally the [holder for a 29.9 × 19.9 mm cabochon](mechanical/cabochon/README.md). Both mounts have editable OpenSCAD sources.
+4. **Flash the board.** Use the [pinned UF2 download script](firmware/get_micropython.py) and the [five application files](firmware/). The [USB updater](tools/usb-updater/README.md) is available for a board already running A3 ECO.
 
 ## Controls
 
@@ -21,8 +38,8 @@ The six characters include human, cat, robot, alien, coder, and HAL 9000. The al
 - **SW2.** Click to change character or hold to start or stop the demo.
 - **SW1 + SW2.** Click together for a reaction or hold for an easter egg. In HAL mode these gestures trigger a single pulse and a double pulse.
 
-## Status and source files
+## Reproducibility
 
-The reference A3 was assembled and the calibrated LCD profile was tested on it. The current HAL artwork and transition changes passed [72 desktop checks](validation/firmware-72mhz-hal9000-check.json). The PCB passed KiCad DRC with zero violations in the publication check. Current draw, runtime, and the optical fit of the latest lens holder still depend on the physical build.
+[Reproduce the build](docs/REPRODUCE.md) covers PCB checks, STL export, textures, the animated overview, and the USB updater. The firmware passed [72 desktop checks](validation/firmware-72mhz-hal9000-check.json), and the PCB passed KiCad DRC with zero violations. The reference LCD profile and row-wise transfer were tested on the assembled A3. Check that profile if you use a different display.
 
-See [Reproducing the build](docs/REPRODUCE.md) for the exact inputs, commands, and generated outputs. Author: Santry. The original software, artwork, and documentation carry the [existing MIT terms](LICENSE). The bundled standard KiCad footprints retain their [upstream terms](LICENSES/KiCad-footprints.txt).
+Author: Santry. The original software, artwork, and documentation carry the [existing MIT terms](LICENSE). The bundled standard KiCad footprints retain their [upstream terms](LICENSES/KiCad-footprints.txt).
