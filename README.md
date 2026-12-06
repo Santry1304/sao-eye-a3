@@ -1,6 +1,6 @@
 # SAO Eye A3
 
-[Русский](README.ru.md) · [Project on Hackaday.io](https://hackaday.io/project/207589-sao-eye-a3-animated-badge-eye) · [Build story on Substack (in Russian)](https://santry.substack.com/p/gpt)
+[Русский](README.ru.md) · [Project on Hackaday.io](https://hackaday.io/project/207589-sao-eye-a3-animated-badge-eye) · [Build story on Substack](https://santry.substack.com/p/gpt)
 
 **SAO Eye A3 is an animated eye for a conference badge.** It plugs into a six-pin Simple Add-On (SAO) header and gets 3.3 V power from the badge. The eye blinks, looks around, and occasionally acts out a short scene. Two buttons control its character, mood, palette, and brightness.
 
