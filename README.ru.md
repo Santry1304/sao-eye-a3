@@ -1,6 +1,6 @@
 # SAO Eye A3
 
-[English](README.md) · [Проект на Hackaday.io](https://hackaday.io/project/207589-sao-eye-a3-animated-badge-eye)
+[English](README.md) · [Проект на Hackaday.io](https://hackaday.io/project/207589-sao-eye-a3-animated-badge-eye) · [Как я сделал глаз для хакерского бейджа с помощью GPT](https://santry.substack.com/p/gpt)
 
 **SAO Eye A3 — анимированный глаз для конференционного бейджа.** Подключается к шестиконтактному разъёму SAO и получает от бейджа питание 3,3 В. Глаз моргает, переводит взгляд и разыгрывает короткие сценки. Две кнопки переключают персонажа, настроение, цвет и яркость.
 
